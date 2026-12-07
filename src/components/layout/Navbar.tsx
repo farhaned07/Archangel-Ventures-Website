@@ -6,9 +6,8 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { bookingHref } from "@/lib/site";
 
 const links = [
-  { href: "/services", label: "Services" },
-  { href: "/implementation-partners", label: "Partnerships" },
-  { href: "/#approach", label: "Approach" },
+  { href: "/#offer-stack", label: "What you get" },
+  { href: "/#plans", label: "Pricing" },
   { href: "/work", label: "Work" },
   { href: "/company", label: "Company" },
 ];
@@ -41,10 +40,10 @@ export function Navbar() {
         <nav className="page-shell nav-inner" aria-label="Main navigation">
           <Link href="/" aria-label="Archangel home" className="wordmark">ΛRCHΛNGEL</Link>
           <div className="desktop-links">
-            {links.map((l) => <Link key={l.href} href={l.href} aria-current={pathname === l.href || (l.href==="/#approach" && pathname==="/") ? "page" : undefined}>{l.label}</Link>)}
+            {links.map((l) => <Link key={l.href} href={l.href} aria-current={pathname === l.href || false ? "page" : undefined}>{l.label}</Link>)}
           </div>
           <Link href={bookingHref} className="nav-call max-md:!hidden" data-cta="nav-opportunity-call">
-            Start a project <ArrowUpRight size={16} aria-hidden="true" />
+            Book a call <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
           <button type="button" className="menu-toggle" style={{ marginLeft: "auto", width: 44, height: 44, border: 0, background: "transparent", color: "inherit" }} aria-label="Open navigation" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(true)}>
             <Menu size={28} strokeWidth={1.4} />
