@@ -863,8 +863,8 @@ body .site-footer .footer-main nav,body .site-footer .footer-contact{gap:6px}
 body .site-footer .footer-main > div:first-child > p{margin:12px 0}
 body .site-footer .footer-main nav>span,body .site-footer .footer-contact>span{color:var(--ac-text);font-size:11px}
 body .site-footer .footer-bottom{font-size:11px}
-body:has(.arch-commercial) .site-footer .footer-main{display:none}
-body:has(.arch-commercial) .site-footer .footer-bottom{padding-top:0}
+body .site-footer .footer-main{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;padding-bottom:24px}
+body .site-footer .footer-bottom{padding-top:0}
 body .site-header .nav-call:hover{background:#ffffff10;color:var(--ac-text)}
 body .mobile-navigation .mobile-nav-top .wordmark{color:var(--ac-text)}
 body .mobile-navigation nav a{font-size:22px;padding:16px 0}
@@ -935,3 +935,57 @@ body .cap-page .cap-card-top,body .cap-page .cap-card-flow,body .cap-page .cap-e
  body .privacy-inner,body .confirmed-inner{padding-top:88px}
  body .site-footer .footer-main{gap:20px}
 }
+
+/* Precision tokens apply across every public route, including legacy editorial content. */
+:root{--background:#101113;--foreground:#f0f1f2;--muted:#a2a6ad;--line:#ffffff18;--surface:#17191b;--ink:#f0f1f2;color-scheme:dark}
+body{background:#101113;color:#f0f1f2}
+body .page-shell,body .adv-shell{width:min(1080px,calc(100% - 64px));margin-inline:auto}
+body .site-header{background:#101113f5;border-color:#ffffff18}
+body .site-footer .footer-main{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;padding-bottom:24px}
+body .site-footer .footer-main p,body .site-footer .footer-main span{color:#a2a6ad;font-size:13px}
+body .site-footer .footer-main .wordmark{color:#f0f1f2;font-size:16px;letter-spacing:.07em}
+body .site-footer nav,body .site-footer .footer-contact{gap:8px;font-size:13px}
+body .site-footer .footer-main a{color:#a2a6ad}
+body .site-footer .footer-main a:hover{color:#f0f1f2}
+body .site-footer .footer-bottom{border-top:1px solid #ffffff18;padding-top:16px}
+body .mobile-navigation nav{margin:28px 0}
+body .mobile-navigation nav a{font-size:20px;padding:13px 0}
+body .mobile-navigation .wordmark{color:#f0f1f2}
+body .mobile-navigation nav a span{color:#a2a6ad}
+body .interior,body .privacy-page,body .adv-site{background:#101113;color:#f0f1f2;--adv-paper:#101113;--adv-ink:#f0f1f2;--adv-muted:#a2a6ad;--adv-faint:#a2a6ad;--adv-line:#ffffff18;--adv-petrol:#a8cfc0;--adv-mist:#17191b}
+body .interior .page-hero,body .privacy-inner,body .adv-site .adv-service-hero,body .adv-site .adv-work-hero{padding-top:124px;padding-bottom:40px;background:transparent;text-align:left}
+body .interior h1,body .privacy-title,body .adv-site .adv-service-hero h1,body .adv-site .adv-work-hero h1{font-size:clamp(36px,4.25vw,62px);font-weight:500;letter-spacing:-.057em;line-height:1.1;color:#f0f1f2;margin:0 0 20px}
+body .interior h2,body .privacy-section-title,body .adv-site h2,body .adv-site .adv-contact h2{font-size:clamp(25px,3vw,34px);line-height:1.2;letter-spacing:-.04em;font-weight:500;color:#f0f1f2}
+body .interior h3,body .adv-site h3{font-weight:500;color:#f0f1f2}
+body .interior .muted,body .adv-site h1 em,body .adv-site h2 em{color:#c0c5c8}
+body .interior .hero-deck,body .adv-site .adv-service-hero p,body .adv-site .adv-work-hero p,body .privacy-lead{font-size:16px;line-height:1.65;color:#a2a6ad;max-width:680px;margin:0 0 20px}
+body .interior .section-label,body .interior .route-breadcrumb,body .adv-site .adv-eyebrow,body .adv-site .adv-marker,body .adv-site .adv-kicker,body .adv-site .adv-service-no,body .privacy-eyebrow{color:#a8cfc0;font-size:11px;letter-spacing:.075em}
+body .interior .section-grid,body .interior .company-section,body .interior .article-layout,body .adv-service-content,body .adv-work-stack,body .adv-models,body .adv-services-visual,body .adv-work-third{padding-block:44px;background:#101113}
+body .interior .section-grid,body .adv-service-line,body .adv-models,body .adv-services-visual,body .adv-work-third{border-color:#ffffff18}
+body .interior .dark-section,body .interior .closing,body .adv-site .adv-contact{background:#17191b;color:#f0f1f2;padding-block:40px;border-top:1px solid #ffffff18}
+body .interior .prose,body .interior .section-copy,body .interior .article-body,body .privacy-section-copy,body .adv-site .adv-service-desc,body .adv-site .adv-service-intro p,body .adv-site .adv-service-meta p,body .adv-site .adv-service-meta li,body .adv-site .adv-model-row p,body .adv-site .adv-contact-row p,body .adv-site .adv-services-visual p,body .adv-site .adv-work-third p{color:#a2a6ad;font-size:15px;line-height:1.65}
+body .interior .booking-panel,body .interior .workshop-sheet,body .interior .company-facts,body .interior .article-stats,body .interior .faq-list,body .adv-site .arch-system,body .adv-site .adv-feature{background:#17191b;color:#f0f1f2;border:1px solid #ffffff18;border-radius:8px;box-shadow:none}
+body .interior .booking-panel,body .interior .workshop-sheet{padding:24px}
+body .interior .booking-panel p,body .interior .workshop-sheet p,body .interior .company-facts dd,body .interior .company-facts dt,body .interior .deliverables,body .interior .sheet-note,body .interior .article-sidebar,body .interior .article-byline,body .interior .booking-meta,body .adv-site .adv-service-meta strong,body .adv-site .adv-feature-content p,body .adv-site .adv-feature-content small,body .adv-site .arch-system p,body .adv-site .adv-work-note{color:#a2a6ad}
+body .interior .button-primary,body .adv-site .adv-button{background:#e8eae9;color:#151716;border-radius:6px;min-height:44px;padding:10px 15px;gap:12px;font-size:13px;font-weight:600;box-shadow:none}
+body .interior .button-primary:hover,body .adv-site .adv-button:hover{background:#fff;color:#151716;transform:none}
+body .interior .text-link,body .adv-site .adv-underline-link,body .adv-site .adv-feature-content a,body .privacy-back,body .privacy-email{color:#a8cfc0;font-size:14px}
+body .adv-site .adv-service-line{grid-template-columns:140px minmax(0,1fr);gap:28px;padding:30px 0}
+body .adv-site .adv-service-intro{padding-bottom:24px}
+body .adv-site .adv-service-meta{gap:24px}
+body .adv-site .adv-service-meta aside{background:transparent;border-color:#ffffff18}
+body .adv-site .arch-capability-index a{color:#f0f1f2;border-color:#ffffff18}
+body .adv-site .arch-system>div{border-color:#ffffff18}
+body .adv-site .adv-feature-content{padding:28px}
+body .adv-site .adv-feature-content h3{font-size:clamp(25px,3vw,36px);letter-spacing:-.045em}
+body .adv-site .adv-feature-screen{background:#1c1f21;padding:24px}
+body .adv-site .adv-feature{min-height:0;overflow:hidden}
+body .adv-site .adv-contact-row{margin:18px 0 24px}
+body .adv-site .adv-contact h2{margin:14px 0}
+body .adv-site .adv-contact-bottom{color:#a2a6ad;border-color:#ffffff18}
+body .privacy-body,body .privacy-section{background:transparent;border-color:#ffffff18;color:#a2a6ad}
+body .interior .editorial-list li,body .interior .faq-list details,body .interior .company-facts div,body .interior .article-sidebar{border-color:#ffffff18}
+body .interior .profile-quote{color:#f0f1f2;font-size:clamp(24px,3vw,36px)}
+body .interior .article-body a{color:#a8cfc0}
+@media(max-width:800px){body .site-footer .footer-main{grid-template-columns:1fr 1fr}body .adv-site .adv-service-line{grid-template-columns:1fr;gap:12px}body .adv-site .adv-service-meta{grid-template-columns:1fr}}
+@media(max-width:600px){body .page-shell,body .adv-shell{width:calc(100% - 40px)}body .interior .page-hero,body .privacy-inner,body .adv-site .adv-service-hero,body .adv-site .adv-work-hero{padding-top:88px;padding-bottom:24px}body .interior h1,body .privacy-title,body .adv-site .adv-service-hero h1,body .adv-site .adv-work-hero h1{font-size:clamp(29px,9vw,35px)}body .interior h2,body .adv-site h2,body .adv-site .adv-contact h2{font-size:25px}body .interior .hero-deck,body .adv-site .adv-service-hero p,body .adv-site .adv-work-hero p,body .privacy-lead{font-size:14px}body .interior .section-grid,body .interior .company-section,body .interior .article-layout,body .adv-service-content,body .adv-work-stack,body .adv-models,body .adv-services-visual,body .adv-work-third{padding-block:27px}body .interior .dark-section,body .interior .closing,body .adv-site .adv-contact{padding-block:27px}body .interior .booking-panel,body .interior .workshop-sheet,body .adv-site .adv-feature-content{padding:18px}body .adv-site .adv-feature-screen{padding:12px}body .site-footer .footer-main{grid-template-columns:1fr;gap:18px}body .site-footer .footer-bottom{font-size:11px}}
