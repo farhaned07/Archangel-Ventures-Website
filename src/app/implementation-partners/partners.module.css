@@ -23,3 +23,5 @@
 .faq p{font-size:16px;line-height:1.65;color:var(--adv-muted);max-width:790px;margin:16px 0 0!important}
 @media(max-width:1050px){.plans{grid-template-columns:1fr}.description{min-height:0}.plan a{align-self:flex-start}.plan{padding:30px}.priceBlock strong,.annual strong{font-size:40px}}
 @media(max-width:600px){.audience{justify-content:flex-start;gap:12px 20px;margin-top:36px}.audience>span:first-child{width:100%}.plan{padding:22px}.plan a{align-self:stretch}}
+
+.audience{justify-content:flex-start;margin-top:35px}.plan{background:#142322}.annual{background:#203b36}.plan .description{min-height:4.5em}@media(max-width:1050px){.plan .description{min-height:0}.plans{gap:20px}}@media(max-width:700px){.section{padding-block:48px}.audience{margin-top:24px}.plan{padding:22px}.priceBlock strong,.annual strong{font-size:36px}}
