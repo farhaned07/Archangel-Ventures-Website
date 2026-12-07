@@ -14,6 +14,7 @@ export function Footer() {
         <nav aria-label="Footer navigation">
           <span>Explore</span>
           <Link href="/services">Deployment services</Link>
+          <Link href="/implementation-partners">Implementation partnerships</Link>
           <Link href="/work">Selected work</Link>
           <Link href="/#approach">How we work</Link>
           <Link href="/ai-transformation">30-day implementation pilot</Link>
