@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { bookingHref } from "@/lib/site";
-import { SystemImage } from "@/components/deployment/Visuals";
-import { CapabilityAtlas } from "@/components/deployment/CinematicArt";
-import { MobileAtlas } from "@/components/deployment/MobileArt";
+
+
+
 
 export const metadata: Metadata = {
   title: "AI Deployment & Forward Deployed Engineering Services | Archangel",
@@ -27,7 +27,7 @@ export default function ServicesPage(){
         <h1>From first principles.<br/><em>To working systems.</em></h1>
         <p>We build beside your team, integrating AI with the workflows, tools and decisions that run your business. We choose technology by fit, not affiliation.</p>
         <Link className="adv-button adv-button-black" href={bookingHref} data-cta="adv-services-top">Discuss your deployment <ArrowUpRight size={17}/></Link>
-        <div className="am4-desktop-art"><CapabilityAtlas/></div><div className="am4-mobile-art"><MobileAtlas/></div>
+        <div className="arch-capability-index">{capabilities.map(c=><a href={"#"+c.id} key={c.id}><span>{c.number}</span>{c.title}<ArrowUpRight size={16}/></a>)}</div>
       </div>
     </section>
     <section className="adv-service-content">
@@ -51,7 +51,7 @@ export default function ServicesPage(){
     <section className="adv-services-visual">
       <div className="adv-shell adv-services-visual-grid">
         <div><span className="adv-marker">MODEL-INDEPENDENT ENGINEERING</span><h2>Choose the tools.<br/>Own the outcome.</h2><p>We can evaluate OpenAI, Anthropic Claude, Google Gemini, open-weight models and conventional software. The best architecture is the one that satisfies your requirements for quality, safety, cost and reliability.</p><p><small>Provider names indicate technologies we may evaluate, not partnerships, endorsements or certifications.</small></p><Link className="adv-underline-link" href={bookingHref}>Find your first use case <ArrowRight size={18}/></Link></div>
-        <SystemImage/>
+        <div className="arch-system"><span className="adv-marker">ARCHITECTURE DECISIONS</span>{[["01","Quality","Evaluate against representative tasks"],["02","Reliability","Test failure modes and escalation"],["03","Cost","Measure usage and operational overhead"],["04","Security","Agree access and data controls"]].map(([n,t,d])=><div key={n}><span>{n}</span><section><h3>{t}</h3><p>{d}</p></section></div>)}</div>
       </div>
     </section>
   </main>;
