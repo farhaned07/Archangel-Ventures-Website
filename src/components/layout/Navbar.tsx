@@ -7,6 +7,7 @@ import { bookingHref } from "@/lib/site";
 
 const links = [
   { href: "/services", label: "Services" },
+  { href: "/implementation-partners", label: "Partnerships" },
   { href: "/#approach", label: "Approach" },
   { href: "/work", label: "Work" },
   { href: "/company", label: "Company" },
