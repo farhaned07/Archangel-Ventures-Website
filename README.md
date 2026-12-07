@@ -29,7 +29,11 @@ Archangel works with management teams to:
 
 The current commercial focus is AI transformation in Thailand, supported by applied AI product and engineering work.
 
+International technology companies can also engage Archangel through recurring embedded, dedicated or managed implementation partnerships, with monthly and annual options.
+
 ## Key public pages
+
+- [Implementation partnerships](https://archangel-ventures-website.vercel.app/implementation-partners)
 
 - [Archangel Company Limited](https://archangel-ventures-website.vercel.app/company)
 - [AI Transformation Partner Thailand](https://archangel-ventures-website.vercel.app/ai-transformation-partner-thailand)

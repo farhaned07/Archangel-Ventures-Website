@@ -688,3 +688,42 @@
  .av3-review-status{max-width:none!important}
  .av3-operation-panel{padding:12px}
 }
+
+/* Commercial editorial pass: scoped to deployment pages. */
+.adv-site .adv-hero,.adv-work-hero{background:var(--adv-paper)}
+.adv-hero-inner{padding-top:clamp(90px,10vw,145px)}
+.adv-hero-center{text-align:left;margin:0;max-width:1000px;padding:clamp(35px,5vw,70px) 0 42px}
+.adv-hero h1{font-size:clamp(48px,7vw,98px);line-height:1.02;letter-spacing:-.067em;margin-bottom:24px}
+.adv-hero-description{margin:0 0 28px;max-width:690px;font-size:clamp(17px,1.6vw,21px);line-height:1.55}
+.adv-hero .adv-actions,.arch-partners .adv-actions{justify-content:flex-start}
+.arch-pathways{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--adv-line);border-bottom:1px solid var(--adv-line)}
+.arch-pathways>a{display:block;position:relative;padding:26px 48px 26px 0;color:var(--adv-ink)}
+.arch-pathways>a+a{border-left:1px solid var(--adv-line);padding-left:30px}
+.arch-pathways>a>span,.arch-identity{font-size:10px;font-weight:600;letter-spacing:.1em;color:var(--adv-muted)}
+.arch-pathways h2{font-size:clamp(25px,3vw,42px);letter-spacing:-.045em;margin:14px 0 10px;line-height:1.1}
+.arch-pathways p{font-size:15px;line-height:1.5;color:var(--adv-muted);margin:0}
+.arch-pathways>a>svg{position:absolute;right:14px;top:26px}
+.arch-pathways>a:hover h2{color:var(--adv-petrol)}
+.arch-identity{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;line-height:1.6}
+.arch-system{border:1px solid var(--adv-line);background:var(--adv-paper);padding:26px;align-self:center;min-width:0}
+.arch-system>div{display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--adv-line)}
+.arch-system>div:last-child{border:0;padding-bottom:0}
+.arch-system>div>span{font-size:12px;color:var(--adv-muted)}
+.arch-system h3{font-size:21px;letter-spacing:-.035em;margin:0 0 5px}
+.arch-system p{font-size:14px;line-height:1.5;color:var(--adv-muted);margin:0}
+.arch-capability-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;text-align:left;margin-top:45px;border-top:1px solid var(--adv-line)}
+.arch-capability-index a{display:flex;align-items:center;gap:12px;padding:19px 0;border-bottom:1px solid var(--adv-line);color:var(--adv-ink);font-size:16px}
+.arch-capability-index a span{font-size:11px;color:var(--adv-muted)}
+.arch-capability-index a svg{margin-left:auto;flex-shrink:0}
+.adv-service-hero,.adv-work-hero{text-align:left;padding-top:clamp(100px,12vw,160px)}
+.adv-service-hero h1,.adv-work-hero h1{margin:0 0 22px;font-size:clamp(44px,6.6vw,90px);line-height:1.04}
+.adv-service-hero p,.adv-work-hero p{margin:0 0 25px;max-width:740px}
+.adv-feature-hanna .adv-feature-screen,.adv-feature-ops .adv-feature-screen{background:#e7ebe7}
+.adv-feature-content::before{display:none}
+.adv-product-ui{box-shadow:none}
+.adv-step:first-child{background:none}
+.adv-step h3{margin-top:26px}
+.adv-site .adv-method{background:#142322}
+@media(max-width:700px){
+.adv-hero-inner{padding-top:86px}.adv-hero-center{padding:26px 0 30px}.adv-hero-meta{font-size:9px;line-height:1.5}.adv-hero h1{font-size:clamp(39px,10vw,62px);line-height:1.06;margin-bottom:18px}.adv-hero-description{font-size:16px;margin-bottom:22px;max-width:100%}.adv-hero .adv-actions{align-items:flex-start;gap:8px}.adv-hero .adv-actions .adv-button{max-width:none}.adv-hero .adv-actions .adv-text-button{min-height:44px}.adv-site .adv-hero{padding-bottom:36px}.arch-pathways{grid-template-columns:1fr}.arch-pathways>a,.arch-pathways>a+a{padding:20px 35px 20px 0;border-left:0}.arch-pathways>a+a{border-top:1px solid var(--adv-line)}.arch-pathways h2{font-size:26px;margin:9px 0 7px}.arch-pathways p{font-size:14px}.arch-pathways>a>svg{right:0;top:20px}.arch-identity{font-size:9px}.arch-system{padding:19px}.arch-capability-index{grid-template-columns:1fr;margin-top:28px}.adv-service-hero,.adv-work-hero{padding-top:94px}.adv-service-hero h1,.adv-work-hero h1{font-size:clamp(39px,10vw,60px)}.adv-site h2{font-size:clamp(32px,8.8vw,49px)}.adv-thesis,.adv-offerings,.adv-workshow,.adv-method,.adv-models,.adv-service-content{padding-block:55px}.adv-heading-row{margin-bottom:30px}.adv-contact h2{font-size:clamp(42px,11vw,70px)}.adv-contact-row{margin-bottom:55px}.adv-step h3{margin-top:12px}.arch-partners .adv-actions{align-items:flex-start}.arch-partners .adv-actions .adv-button{max-width:none}
+}
