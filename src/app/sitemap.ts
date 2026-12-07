@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-09-21");
 
   return [
+    { url: absoluteUrl("/implementation-partners"), lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.95 },
     {
       url: absoluteUrl("/"),
       lastModified,
