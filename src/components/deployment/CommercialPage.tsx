@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowUpRight, ArrowDown, Box, Workflow, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, ArrowDown } from "lucide-react";
 import { bookingHref } from "@/lib/site";
+import { IsometricArt } from "./IsometricArt";
 
 
 const stack = [
@@ -28,18 +29,13 @@ export function CommercialPage() {
     <div className="ac-actions"><Link href={bookingHref} className="ac-button" data-cta="commercial-hero">Book a 15-minute call <ArrowUpRight size={15}/></Link><a href="#plans" className="ac-secondary">See plans <ArrowDown size={14}/></a></div>
     <p className="ac-trust">Built for AI platforms, SaaS companies, and automation agencies.</p>
    </div>
-   <aside className="ac-diagram" aria-label="Illustrative implementation process">
-    <div className="ac-diagram-head"><span>Implementation / workflow</span><span>01—03</span></div>
-    <div className="ac-diagram-body">
-     <div className="ac-node"><span className="ac-symbol"><Box size={17}/></span><div><b>Your AI product</b><small>Agents · software · APIs</small></div></div><div className="ac-connector"/>
-     <div className="ac-node"><span className="ac-symbol"><Workflow size={17}/></span><div><b>Archangel engineering</b><small>Scope · build · test · deploy</small></div></div><div className="ac-connector"/>
-     <div className="ac-node ac-final"><span className="ac-symbol"><CheckCircle2 size={17}/></span><div><b>Customer environment</b><small>Integrated · tested · handed over</small></div></div>
-    </div><div className="ac-diagram-foot">REFERENCE WORKFLOW · NOT A LIVE CUSTOMER SYSTEM</div>
-   </aside>
-  </div></section>
+   <figure className="ac-hero-visual" aria-label="Illustrative flow from AI product through Archangel to customer environment">
+     <IsometricArt kind="hero"/>
+     <figcaption><span>Your AI product</span><span>Archangel</span><span>Customer systems</span></figcaption>
+   </figure>  </div></section>
   <section id="approach" className="ac-section"><div className="ac-wrap" id="offer-stack">
    <div className="ac-section-title"><h2>What you get</h2><p>One engineering partner. From signed deal to live system.</p></div>
-   <div className="ac-stack">{stack.map(([title,desc],i)=><article className="ac-item" key={title}><span className="ac-num">{String(i+1).padStart(2,"0")}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div>
+   <div className="ac-visual-stack">{(["assemble","release","operate"] as const).map((kind,i)=><article className="ac-visual-card" key={kind}><div className="ac-card-art"><IsometricArt kind={kind}/><span className="ac-card-index">0{i+1} / 03</span></div><div className="ac-card-copy">{stack.slice(i*2,i*2+2).map(([title,desc])=><div key={title}><h3>{title}</h3><p>{desc}</p></div>)}</div></article>)}</div>
   </div></section>
   <section id="plans" className="ac-section"><div className="ac-wrap">
    <div className="ac-section-title"><h2>Pricing</h2><p>All plans include the full service stack above. USD.</p></div>
