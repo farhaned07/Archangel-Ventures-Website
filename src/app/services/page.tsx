@@ -47,6 +47,7 @@ export default function ServicesPage(){
         </article>)}
       </div>
     </section>
+    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">ONGOING DELIVERY</span><h2>More than<br/>a single project.</h2></div><div><p>Technology companies can reserve ongoing engineering capacity through monthly or annual implementation partnerships.</p><Link className="adv-underline-link" href="/implementation-partners">Explore partnership plans <ArrowUpRight size={18}/></Link></div></div></section>
     <section className="adv-services-visual">
       <div className="adv-shell adv-services-visual-grid">
         <div><span className="adv-marker">MODEL-INDEPENDENT ENGINEERING</span><h2>Choose the tools.<br/>Own the outcome.</h2><p>We can evaluate OpenAI, Anthropic Claude, Google Gemini, open-weight models and conventional software. The best architecture is the one that satisfies your requirements for quality, safety, cost and reliability.</p><p><small>Provider names indicate technologies we may evaluate, not partnerships, endorsements or certifications.</small></p><Link className="adv-underline-link" href={bookingHref}>Find your first use case <ArrowRight size={18}/></Link></div>
