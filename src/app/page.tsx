@@ -65,6 +65,8 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">FOR TECHNOLOGY COMPANIES</span><h2>Your customers.<br/>Our engineering.</h2></div><div><p>Expand your implementation capacity with an embedded, dedicated or managed engineering partnership. Monthly and annual engagements for technology companies worldwide.</p><Link className="adv-underline-link" href="/implementation-partners">Explore implementation partnerships <ArrowUpRight size={18}/></Link></div></div></section>
+
     <section className="adv-workshow" id="selected-work">
       <div className="adv-shell">
         <div className="adv-heading-row adv-work-heading"><div><span className="adv-marker">03 / WORK & STUDIES</span><h2>See what we build.</h2></div><p>Real product development and clearly identified technical demonstrations. No borrowed client logos or invented impact statistics.</p></div>
