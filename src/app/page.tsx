@@ -6,11 +6,11 @@ import { HannaPreview, WorkflowPreview } from "@/components/deployment/Visuals";
 
 
 export const metadata: Metadata = {
-  title: "Forward Deployed AI Engineering in Thailand | Archangel",
-  description: "We deploy AI where work happens. Embedded engineers, AI agents, custom integrations and production-ready systems, built with the right model for each business.",
+  title: "AI Customer Implementation Partner | Archangel",
+  description: "Forward-deployed engineering for AI and software companies. Customer integrations, agent deployments and ongoing delivery. Monthly and annual partnerships from Bangkok.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Archangel — We deploy AI where work happens",
+    title: "Archangel — Your customer implementation partner",
     description: "Model-independent AI engineering. From first workflow to reliable production system, built alongside your team in Thailand and beyond.",
     url: "/", type: "website", locale: "en_TH", siteName: "Archangel",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Archangel forward deployed AI engineering" }],
@@ -36,12 +36,12 @@ export default function Home() {
       <div className="adv-shell adv-hero-inner">
         <div className="adv-hero-meta"><span>ARCHANGEL / FORWARD DEPLOYED ENGINEERING</span><span>INDEPENDENT AI DEPLOYMENT · THAILAND</span></div>
         <div className="adv-hero-center">
-          <p className="adv-eyebrow">FROM EXPERIMENT TO PRODUCTION</p>
-          <h1>We deploy AI<br/><em>where work happens.</em></h1>
-          <p className="adv-hero-description">Forward-deployed engineers for real business systems. For technology companies, we turn signed customer deployments into scoped, tested and integrated solutions. For enterprises, we build AI into the work itself.</p>
-          <div className="adv-actions"><Link className="adv-button adv-button-black" href={bookingHref} data-cta="adv-home-hero">Discuss a deployment <ArrowUpRight size={17}/></Link><Link href="/implementation-partners" className="adv-text-button">Implementation partnerships <ArrowUpRight size={17}/></Link></div>
+          <p className="adv-eyebrow">CUSTOMER IMPLEMENTATION ENGINEERING</p>
+          <h1>You sell the solution.<br/><em>We get it into production.</em></h1>
+          <p className="adv-hero-description">Embedded implementation engineering for AI and software companies. We handle customer integrations, agent deployments and ongoing technical delivery so your team can focus on building and selling your product.</p>
+          <div className="adv-actions"><Link className="adv-button adv-button-black" href="/implementation-partners#plans" data-cta="adv-home-hero">See partnership plans <ArrowUpRight size={17}/></Link><Link href={bookingHref} className="adv-text-button">Discuss your backlog <ArrowUpRight size={17}/></Link></div>
         </div>
-        <div className="arch-pathways"><Link href="/services"><span>01 / FOR ENTERPRISES</span><h2>Deploy AI in your business.</h2><p>Scoped implementation, systems integration and production operations.</p><ArrowUpRight size={22}/></Link><Link href="/implementation-partners"><span>02 / FOR TECHNOLOGY COMPANIES</span><h2>You sell. We implement.</h2><p>Customer discovery, integrations, agent deployment, testing and ongoing support. From $5,000/month or $55,000/year.</p><ArrowUpRight size={22}/></Link></div><div className="arch-identity">BANGKOK, THAILAND <span>·</span> THAILAND BOI PROMOTED <span>·</span> MODEL-INDEPENDENT</div>
+        <div className="arch-pathways"><Link href="/implementation-partners"><span>01 / FOR TECHNOLOGY COMPANIES</span><h2>You sell. We implement.</h2><p>Customer discovery, integrations, agent deployment, testing and ongoing support. From $5,000/month or $55,000/year.</p><ArrowUpRight size={22}/></Link><Link href="/services"><span>02 / FOR ENTERPRISES</span><h2>Deploy AI in your business.</h2><p>Scoped implementation, systems integration and production operations.</p><ArrowUpRight size={22}/></Link></div><div className="arch-identity">BANGKOK, THAILAND <span>·</span> THAILAND BOI PROMOTED <span>·</span> MODEL-INDEPENDENT</div>
       </div>
     </section>
 
@@ -49,9 +49,9 @@ export default function Home() {
       <div className="adv-shell adv-thesis-grid">
         <div className="adv-thesis-copy">
           <span className="adv-marker">01 / WHAT WE BELIEVE</span>
-          <h2>AI is powerful.<br/><span>Deployment is the work.</span></h2>
-          <p>Good models are increasingly available. Making them useful inside real organizations takes something else: understanding the workflow, connecting the systems, designing the controls and staying responsible after launch.</p>
-          <p>We work directly with domain experts and engineering teams. We don't arrive with a prescribed product or a single-model agenda.</p>
+          <h2>The sale is signed.<br/><span>Now the work begins.</span></h2>
+          <p>Every customer has different systems, data and operating rules. We take on the agreed engineering work between a signed deal and a tested, operational deployment.</p>
+          <p>Your team retains the customer relationship. We work alongside your technical owners, with defined acceptance criteria, documented handover and weekly delivery reporting.</p>
           <Link className="adv-underline-link" href="/services">What we can deploy <ArrowUpRight size={18}/></Link>
         </div>
         <div className="arch-system"><span className="adv-marker">REFERENCE DELIVERY ARCHITECTURE</span>{[["01","Business systems","APIs · CRM · documents · data"],["02","Intelligence layer","Model routing · agents · workflow logic"],["03","Control & evaluation","Permissions · validation · human review"],["04","Production operations","Monitoring · handover · improvements"]].map(([n,t,d])=><div key={n}><span>{n}</span><section><h3>{t}</h3><p>{d}</p></section></div>)}</div>
@@ -60,12 +60,12 @@ export default function Home() {
 
     <section className="adv-offerings" id="capabilities">
       <div className="adv-shell">
-        <div className="adv-heading-row"><div><span className="adv-marker">02 / OUR PRACTICE</span><h2>Built for the<br/>complex work.</h2></div><p>From an uncertain first use case to an operational system, Archangel brings the engineering capacity to get there.</p></div>
+        <div className="adv-heading-row"><div><span className="adv-marker">02 / OUR PRACTICE</span><h2>What we<br/>take off your plate.</h2></div><p>From customer-specific APIs to release readiness, our four engineering disciplines support the full implementation lifecycle.</p></div>
         <div className="adv-offerings-list">{services.map(s=><Link className="adv-offering" key={s.no} href={s.link}><span className="adv-offer-no">{s.no} / 04</span><div><h3>{s.name}</h3><p>{s.desc}</p></div><MoveUpRight size={24} strokeWidth={1.4}/></Link>)}</div>
       </div>
     </section>
 
-    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">FOR TECHNOLOGY COMPANIES</span><h2>Your customers.<br/>Our engineering.</h2></div><div><p>Have signed customers but not enough engineering capacity to deploy their solutions? We take on a defined implementation backlog—from customer discovery and custom integrations to testing, rollout and ongoing support. Start with a paid sprint or reserve monthly or annual capacity.</p><Link className="adv-underline-link" href="/implementation-partners">See the offer and pricing <ArrowUpRight size={18}/></Link></div></div></section>
+    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">FOR TECHNOLOGY COMPANIES</span><h2>Start with one deployment.<br/>Scale with demand.</h2></div><div><p>Begin with a scoped paid sprint from $2,500. Reserve ongoing capacity from $5,000 per month or $55,000 per year when the fit is proven. Every partnership includes discovery, engineering, evaluation, rollout, support and reporting within agreed capacity.</p><Link className="adv-underline-link" href="/implementation-partners">See the offer and pricing <ArrowUpRight size={18}/></Link></div></div></section>
 
     <section className="adv-workshow" id="selected-work">
       <div className="adv-shell">
@@ -97,7 +97,7 @@ export default function Home() {
     </section>
 
     <section className="adv-contact">
-      <div className="adv-shell adv-contact-wrap"><span className="adv-marker">06 / START HERE</span><h2>Bring us the<br/><em>hard part.</em></h2><div className="adv-contact-row"><p>Have an AI pilot that needs to ship, or a workflow you know could work better? Tell us what's blocking it. We'll define a practical first move.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="adv-home-contact">Start a conversation <ArrowRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div>
+      <div className="adv-shell adv-contact-wrap"><span className="adv-marker">06 / START HERE</span><h2>What is blocking<br/><em>your next deployment?</em></h2><div className="adv-contact-row"><p>Bring a customer deployment, integration backlog or enterprise workflow. We will discuss scope, technical dependencies and whether a paid sprint or ongoing partnership is the right fit.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="adv-home-contact">Book a 15-minute fit call <ArrowRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div>
     </section>
   </main>;
 }
