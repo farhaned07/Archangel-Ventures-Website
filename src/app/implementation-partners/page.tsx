@@ -25,11 +25,11 @@ const steps = [
 ];
 
 export default function ImplementationPartnersPage() {
-  return <main id="main-content" className="adv-site">
+  return <main id="main-content" className="adv-site arch-partners">
     <section className="adv-service-hero">
       <div className="adv-shell">
         <span className="adv-eyebrow">ARCHANGEL / IMPLEMENTATION PARTNERSHIPS</span>
-        <h1>Your product. Your customers.<br/><em>Our engineering.</em></h1>
+        <h1>Your product.<br/>Your customers.<br/><em>Our engineering.</em></h1>
         <p>Scale customer implementations without building another engineering department. Archangel embeds forward-deployed engineering capacity into technology companies, from discovery to reliable production systems.</p>
         <div className="adv-actions">
           <Link href={bookingHref} className="adv-button adv-button-black" data-cta="partner-hero">Discuss a partnership <ArrowUpRight size={17}/></Link>
