@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Check, MoveUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, MoveUpRight } from "lucide-react";
 import { bookingHref } from "@/lib/site";
-import { FieldImage, HannaPreview, SystemImage, WorkflowPreview } from "@/components/deployment/Visuals";
-import { ProcessGlyph } from "@/components/deployment/CinematicArt";
+import { HannaPreview, WorkflowPreview } from "@/components/deployment/Visuals";
+
 
 export const metadata: Metadata = {
   title: "Forward Deployed AI Engineering in Thailand | Archangel",
@@ -38,10 +38,10 @@ export default function Home() {
         <div className="adv-hero-center">
           <p className="adv-eyebrow">FROM EXPERIMENT TO PRODUCTION</p>
           <h1>We deploy AI<br/><em>where work happens.</em></h1>
-          <p className="adv-hero-description">Embedded engineers who turn powerful AI into working business systems. We work with your team to build, integrate, evaluate and deploy—using whichever technology fits the problem.</p>
-          <div className="adv-actions"><Link className="adv-button adv-button-black" href={bookingHref} data-cta="adv-home-hero">Discuss a deployment <ArrowUpRight size={17}/></Link><a href="#approach" className="adv-text-button">How we work <ArrowDownRight size={17}/></a></div>
+          <p className="adv-hero-description">We build, integrate and operate AI systems for enterprises and technology companies worldwide. Embedded engineering, from first deployment to ongoing delivery.</p>
+          <div className="adv-actions"><Link className="adv-button adv-button-black" href={bookingHref} data-cta="adv-home-hero">Discuss a deployment <ArrowUpRight size={17}/></Link><Link href="/implementation-partners" className="adv-text-button">Implementation partnerships <ArrowUpRight size={17}/></Link></div>
         </div>
-        <FieldImage/>
+        <div className="arch-pathways"><Link href="/services"><span>01 / FOR ENTERPRISES</span><h2>Deploy AI in your business.</h2><p>Scoped implementation, systems integration and production operations.</p><ArrowUpRight size={22}/></Link><Link href="/implementation-partners"><span>02 / FOR TECHNOLOGY COMPANIES</span><h2>Scale customer delivery.</h2><p>Embedded engineering partnerships, monthly or annually.</p><ArrowUpRight size={22}/></Link></div><div className="arch-identity">BANGKOK, THAILAND <span>·</span> THAILAND BOI PROMOTED <span>·</span> MODEL-INDEPENDENT</div>
       </div>
     </section>
 
@@ -54,7 +54,7 @@ export default function Home() {
           <p>We work directly with domain experts and engineering teams. We don't arrive with a prescribed product or a single-model agenda.</p>
           <Link className="adv-underline-link" href="/services">What we can deploy <ArrowUpRight size={18}/></Link>
         </div>
-        <SystemImage/>
+        <div className="arch-system"><span className="adv-marker">REFERENCE DELIVERY ARCHITECTURE</span>{[["01","Business systems","APIs · CRM · documents · data"],["02","Intelligence layer","Model routing · agents · workflow logic"],["03","Control & evaluation","Permissions · validation · human review"],["04","Production operations","Monitoring · handover · improvements"]].map(([n,t,d])=><div key={n}><span>{n}</span><section><h3>{t}</h3><p>{d}</p></section></div>)}</div>
       </div>
     </section>
 
@@ -69,7 +69,7 @@ export default function Home() {
 
     <section className="adv-workshow" id="selected-work">
       <div className="adv-shell">
-        <div className="adv-heading-row adv-work-heading"><div><span className="adv-marker">03 / WORK & STUDIES</span><h2>See what we build.</h2></div><p>Real product development and clearly identified technical demonstrations. No borrowed client logos or invented impact statistics.</p></div>
+        <div className="adv-heading-row adv-work-heading"><div><span className="adv-marker">03 / WORK & STUDIES</span><h2>See what we build.</h2></div><p>Explore original product development and clearly labelled engineering studies.</p></div>
         <div className="adv-feature adv-feature-hanna">
           <div className="adv-feature-content"><span className="adv-kicker">01 / ARCHANGEL PRODUCT · IN DEVELOPMENT</span><h3>Hanna</h3><p>Turning a clinical conversation into structured documentation and a patient-friendly care plan—with the clinician in charge of review.</p><a href="https://www.hanna.care" target="_blank" rel="noreferrer">Explore Hanna <ArrowUpRight size={17}/></a><small>Illustrative interface using sample content. Not a deployed hospital system.</small></div>
           <div className="adv-feature-screen"><HannaPreview/></div>
@@ -84,7 +84,7 @@ export default function Home() {
     <section className="adv-method">
       <div className="adv-shell">
         <div className="adv-method-heading"><span className="adv-marker">04 / HOW FDE WORKS</span><h2>Close to the problem.<br/><em>Accountable for the result.</em></h2><p>We take an evidence-led path from the first working version to something people can operate with confidence.</p></div>
-        <div className="adv-steps">{steps.map(s=><div className="adv-step" key={s.no}><div className="av3-step-heading"><span>{s.no} / 04</span><ProcessGlyph phase={Number(s.no) as 1 | 2 | 3 | 4}/></div><h3>{s.title}</h3><p>{s.desc}</p></div>)}</div>
+        <div className="adv-steps">{steps.map(s=><div className="adv-step" key={s.no}><div className="av3-step-heading"><span>{s.no} / 04</span></div><h3>{s.title}</h3><p>{s.desc}</p></div>)}</div>
         <div className="adv-method-foot"><span><Check size={14}/> Bounded pilots</span><span><Check size={14}/> Model choice by evidence</span><span><Check size={14}/> Human oversight where needed</span></div>
       </div>
     </section>
