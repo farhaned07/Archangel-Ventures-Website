@@ -1071,3 +1071,31 @@ body .site-footer{background:#0b0c0d}
  body .interior .page-hero,body .privacy-inner,body .adv-site .adv-service-hero,body .adv-site .adv-work-hero{padding-top:32px}
 }
 @media(prefers-reduced-motion:reduce){.iso-lift,.iso-sequence,.iso-signal{animation:none}}
+
+/* Precision refinement — measured contrast, visible affordances, annual offer parity. */
+.ac-hero-visual{isolation:isolate;background:radial-gradient(ellipse at 50% 60%,#22262b 0%,#0b0c0d 70%)}
+.ac-hero-visual::before{content:"";position:absolute;inset:12% 0 12%;z-index:-1;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,#000 0%,transparent 72%)}
+.ac-hero-visual figcaption{font-size:11px;letter-spacing:0;gap:12px;border-color:#ffffff14}
+.ac-visual-stack:focus-visible{outline:2px solid #a8cfc0;outline-offset:5px;border-radius:10px}
+.ac-card-art{background:radial-gradient(ellipse at 50% 60%,#1c2024 0%,#111315 70%)}
+.ac-card-copy>div+div{padding-top:16px;border-top:1px solid #ffffff0e}
+.ac-swipe-hint{display:none}
+.ac-annual-block{border-top:1px solid #ffffff14;border-bottom:1px solid #ffffff14;padding:12px 0;margin:14px 0 0}
+.ac-annual{font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.025em;color:#e4e8e7;margin:0;font-weight:500}
+.ac-annual small{font-size:12px;letter-spacing:0;color:#a2a6ad;font-weight:400}
+.ac-annual-note{color:#a8cfc0;margin-top:3px}
+.ac-capacity{border:0;padding-top:0;margin-top:16px}
+.ac-plan .ac-button{justify-content:space-between}
+.ac-plan:nth-child(2){border-color:#849f9a55}
+.ac-pilot{background:linear-gradient(120deg,#191d1e,#111315 78%)}
+@media(max-width:600px){
+ .ac-hero-visual figcaption{font-size:10px;gap:5px}
+ .ac-visual-stack{margin-right:-24px;padding-right:24px;scroll-padding-right:24px;scrollbar-width:none}
+ .ac-visual-stack::-webkit-scrollbar{display:none}
+ .ac-visual-card{flex-basis:84%;scroll-snap-stop:normal}
+ .ac-swipe-hint{display:flex;justify-content:space-between;color:#a2a6ad;font-size:11px;margin-top:8px}
+ .ac-annual-block{padding:10px 0;margin-top:11px}
+ .ac-plan .ac-button{align-self:stretch}
+ .ac-plan p{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){.ac-visual-card{transition:none}.ac-visual-stack{scroll-behavior:auto}}
