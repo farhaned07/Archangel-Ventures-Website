@@ -29,11 +29,10 @@ export default function BookPage() {
           <h1>
             A free 15-minute call.
             <br />
-            <span className="muted">A useful next step.</span>
+            <span className="muted">A clear delivery plan starts here.</span>
           </h1>
           <p className="hero-deck">
-            Tell us what you want to build or what is not working. We’ll discuss the
-            users, business goal, decision timeline and a useful first milestone.
+            Bring your customer implementation backlog or enterprise workflow. We’ll discuss the scope, technical dependencies, decision timeline and whether a paid sprint or ongoing partnership is a fit.
           </p>
           <div className="booking-meta">
             <span>
@@ -80,12 +79,11 @@ export default function BookPage() {
       <section className="page-shell section-grid">
         <div>
           <SectionLabel number="02">Before the call</SectionLabel>
-          <h2>Bring one problem or product idea.</h2>
+          <h2>Bring one deployment or workflow.</h2>
         </div>
         <div className="prose">
           <p>
-            What needs to change or get built? Who will use it, and what would
-            make the first release worthwhile?
+            What is blocking delivery? Which systems need to connect? Who owns the technical decisions, and what would count as a successful first milestone?
           </p>
           <p>
             A simple description is enough to begin. You do not need to prepare
