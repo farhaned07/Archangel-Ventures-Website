@@ -38,10 +38,10 @@ export default function Home() {
         <div className="adv-hero-center">
           <p className="adv-eyebrow">FROM EXPERIMENT TO PRODUCTION</p>
           <h1>We deploy AI<br/><em>where work happens.</em></h1>
-          <p className="adv-hero-description">We build, integrate and operate AI systems for enterprises and technology companies worldwide. Embedded engineering, from first deployment to ongoing delivery.</p>
+          <p className="adv-hero-description">Forward-deployed engineers for real business systems. For technology companies, we turn signed customer deployments into scoped, tested and integrated solutions. For enterprises, we build AI into the work itself.</p>
           <div className="adv-actions"><Link className="adv-button adv-button-black" href={bookingHref} data-cta="adv-home-hero">Discuss a deployment <ArrowUpRight size={17}/></Link><Link href="/implementation-partners" className="adv-text-button">Implementation partnerships <ArrowUpRight size={17}/></Link></div>
         </div>
-        <div className="arch-pathways"><Link href="/services"><span>01 / FOR ENTERPRISES</span><h2>Deploy AI in your business.</h2><p>Scoped implementation, systems integration and production operations.</p><ArrowUpRight size={22}/></Link><Link href="/implementation-partners"><span>02 / FOR TECHNOLOGY COMPANIES</span><h2>Scale customer delivery.</h2><p>Embedded engineering partnerships, monthly or annually.</p><ArrowUpRight size={22}/></Link></div><div className="arch-identity">BANGKOK, THAILAND <span>·</span> THAILAND BOI PROMOTED <span>·</span> MODEL-INDEPENDENT</div>
+        <div className="arch-pathways"><Link href="/services"><span>01 / FOR ENTERPRISES</span><h2>Deploy AI in your business.</h2><p>Scoped implementation, systems integration and production operations.</p><ArrowUpRight size={22}/></Link><Link href="/implementation-partners"><span>02 / FOR TECHNOLOGY COMPANIES</span><h2>You sell. We implement.</h2><p>Customer discovery, integrations, agent deployment, testing and ongoing support. From $5,000/month or $55,000/year.</p><ArrowUpRight size={22}/></Link></div><div className="arch-identity">BANGKOK, THAILAND <span>·</span> THAILAND BOI PROMOTED <span>·</span> MODEL-INDEPENDENT</div>
       </div>
     </section>
 
@@ -65,7 +65,7 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">FOR TECHNOLOGY COMPANIES</span><h2>Your customers.<br/>Our engineering.</h2></div><div><p>Expand your implementation capacity with an embedded, dedicated or managed engineering partnership. Monthly and annual engagements for technology companies worldwide.</p><Link className="adv-underline-link" href="/implementation-partners">Explore implementation partnerships <ArrowUpRight size={18}/></Link></div></div></section>
+    <section className="adv-models"><div className="adv-shell adv-model-row"><div><span className="adv-marker">FOR TECHNOLOGY COMPANIES</span><h2>Your customers.<br/>Our engineering.</h2></div><div><p>Have signed customers but not enough engineering capacity to deploy their solutions? We take on a defined implementation backlog—from customer discovery and custom integrations to testing, rollout and ongoing support. Start with a paid sprint or reserve monthly or annual capacity.</p><Link className="adv-underline-link" href="/implementation-partners">See the offer and pricing <ArrowUpRight size={18}/></Link></div></div></section>
 
     <section className="adv-workshow" id="selected-work">
       <div className="adv-shell">
