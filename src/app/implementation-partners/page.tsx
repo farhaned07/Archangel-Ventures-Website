@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "International Implementation Partnerships | Archangel",
   description: "Embedded forward-deployed engineering for AI platforms, SaaS companies and technology consultancies. Monthly and annual implementation partnerships from Bangkok.",
   alternates: { canonical: "/implementation-partners" },
-  openGraph: { title: "Implementation Partnerships | Archangel", description: "Your product. Your customers. Our engineering.", url: "/implementation-partners" },
+  openGraph: { title: "Implementation Partnerships | Archangel", description: "You sell the solution. We get it into production.", url: "/implementation-partners" },
 };
 
 const plans = [
@@ -29,18 +29,18 @@ export default function ImplementationPartnersPage() {
     <section className="adv-service-hero">
       <div className="adv-shell">
         <span className="adv-eyebrow">ARCHANGEL / IMPLEMENTATION PARTNERSHIPS</span>
-        <h1>You sell the solution.<br/><em>We implement it.</em></h1>
-        <p>For AI software companies with paying customers and an implementation backlog: we scope, build, integrate, test and deploy customer solutions alongside your team, without requiring you to hire another engineering team.</p>
+        <h1>Your customer.<br/><em>Our implementation engineering.</em></h1>
+        <p>For AI and software companies with signed customers and a delivery backlog. We take on agreed customer integrations, AI agent deployments, testing and handover—under your brand when required.</p>
         <div className="adv-actions">
-          <Link href={bookingHref} className="adv-button adv-button-black" data-cta="partner-hero">Discuss a partnership <ArrowUpRight size={17}/></Link>
-          <a href="#offer-stack" className="adv-text-button">See exactly what is included <ArrowUpRight size={17}/></a>
+          <Link href={bookingHref} className="adv-button adv-button-black" data-cta="partner-hero">Discuss your backlog <ArrowUpRight size={17}/></Link>
+          <a href="#plans" className="adv-text-button">See pricing and plans <ArrowUpRight size={17}/></a>
         </div>
         <div className={styles.audience}><span className="adv-marker">BUILT FOR</span><span>AI technology providers</span><span>Enterprise SaaS</span><span>Automation agencies</span><span>Technology consultancies</span></div>
       </div>
     </section>
     <section className={styles.section} id="offer-stack">
       <div className="adv-shell">
-        <div className="adv-heading-row"><div><span className="adv-marker">01 / THE IMPLEMENTATION OFFER</span><h2>From signed customer<br/>to working system.</h2></div><p>One accountable delivery workstream. Six concrete deliverables, scoped to your reserved engineering capacity.</p></div>
+        <div className="adv-heading-row"><div><span className="adv-marker">01 / THE IMPLEMENTATION OFFER</span><h2>From signed customer<br/>to working system.</h2></div><p>Six concrete deliverables in every partnership. We agree the backlog, capacity and acceptance criteria with your technical owner before work begins.</p></div>
         <div className={styles.stack}>
           {[
             ["01","Customer discovery & deployment blueprint","A scoped implementation plan, integration map, dependencies and acceptance criteria."],
@@ -57,7 +57,7 @@ export default function ImplementationPartnersPage() {
     </section>
     <section className={styles.section} id="plans">
       <div className="adv-shell">
-        <div className="adv-heading-row"><div><span className="adv-marker">02 / ENGAGEMENT MODELS</span><h2>Capacity that<br/>grows with you.</h2></div><p>Choose how much of your implementation backlog we take on. Every plan includes the offer stack within agreed capacity. All prices are in USD.</p></div>
+        <div className="adv-heading-row"><div><span className="adv-marker">02 / ENGAGEMENT MODELS</span><h2>Choose your<br/>delivery capacity.</h2></div><p>Choose how much of your implementation backlog we take on. Every plan includes the offer stack within agreed capacity. All prices are in USD.</p></div>
         <div className={styles.plans}>
           {plans.map((plan, i) => <article key={plan.name} className={styles.plan}>
             <span className={styles.kicker}>0{i+1} / IMPLEMENTATION PARTNER</span>
@@ -93,6 +93,6 @@ export default function ImplementationPartnersPage() {
         </div>
       </div>
     </section>
-    <section className="adv-contact"><div className="adv-shell adv-contact-wrap"><span className="adv-marker">05 / START HERE</span><h2>Build with<br/><em>Archangel.</em></h2><div className="adv-contact-row"><p>Tell us about your product, customer deployments and the engineering capacity you need. We will define the right first engagement together.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="partner-bottom">Book a partnership call <ArrowUpRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div></section>
+    <section className="adv-contact"><div className="adv-shell adv-contact-wrap"><span className="adv-marker">05 / START HERE</span><h2>Bring us your<br/><em>next deployment.</em></h2><div className="adv-contact-row"><p>Tell us about your product, customer deployments and the engineering capacity you need. We will define the right first engagement together.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="partner-bottom">Book a partnership call <ArrowUpRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div></section>
   </main>;
 }
