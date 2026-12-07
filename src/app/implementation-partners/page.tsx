@@ -29,18 +29,35 @@ export default function ImplementationPartnersPage() {
     <section className="adv-service-hero">
       <div className="adv-shell">
         <span className="adv-eyebrow">ARCHANGEL / IMPLEMENTATION PARTNERSHIPS</span>
-        <h1>Your product.<br/>Your customers.<br/><em>Our engineering.</em></h1>
-        <p>Scale customer implementations without building another engineering department. Archangel embeds forward-deployed engineering capacity into technology companies, from discovery to reliable production systems.</p>
+        <h1>You sell the solution.<br/><em>We implement it.</em></h1>
+        <p>For AI software companies with paying customers and an implementation backlog: we scope, build, integrate, test and deploy customer solutions alongside your team, without requiring you to hire another engineering team.</p>
         <div className="adv-actions">
           <Link href={bookingHref} className="adv-button adv-button-black" data-cta="partner-hero">Discuss a partnership <ArrowUpRight size={17}/></Link>
-          <a href="#plans" className="adv-text-button">Explore engagement plans <ArrowUpRight size={17}/></a>
+          <a href="#offer-stack" className="adv-text-button">See exactly what is included <ArrowUpRight size={17}/></a>
         </div>
         <div className={styles.audience}><span className="adv-marker">BUILT FOR</span><span>AI technology providers</span><span>Enterprise SaaS</span><span>Automation agencies</span><span>Technology consultancies</span></div>
       </div>
     </section>
+    <section className={styles.section} id="offer-stack">
+      <div className="adv-shell">
+        <div className="adv-heading-row"><div><span className="adv-marker">01 / THE IMPLEMENTATION OFFER</span><h2>From signed customer<br/>to working system.</h2></div><p>One accountable delivery workstream. Six concrete deliverables, scoped to your reserved engineering capacity.</p></div>
+        <div className={styles.stack}>
+          {[
+            ["01","Customer discovery & deployment blueprint","A scoped implementation plan, integration map, dependencies and acceptance criteria."],
+            ["02","Customer-specific engineering","Configured AI agents, API integrations, workflow logic and backend changes agreed in the backlog."],
+            ["03","Evaluation & release readiness","Representative test cases, regression checks, documented exceptions and a release checklist."],
+            ["04","Production rollout & handover","Agreed deployment, configuration documentation, runbook and handover to the designated system owner."],
+            ["05","Ongoing engineering support","Triage, fixes, monitoring improvements and backlog delivery within reserved hours and agreed response windows."],
+            ["06","Partner delivery management","Weekly report covering shipped work, remaining capacity, blockers and next milestones; white-label participation by agreement."],
+          ].map(([n,t,d])=><article key={n}><span className="adv-marker">{n} / 06</span><h3>{t}</h3><p>{d}</p></article>)}
+        </div>
+        <div className={styles.fit}><div><span className="adv-marker">A CONCRETE FIRST ENGAGEMENT</span><h3>One customer. One workflow. One agreed milestone.</h3><p>Example: connect a voice AI agent to a customer's CRM and booking system, test representative calls, and hand over a deployment runbook. The scope and timing depend on access, complexity and acceptance criteria.</p></div><div><span className="adv-marker">PAID IMPLEMENTATION SPRINT</span><h3>From $2,500</h3><p>Start with a bounded paid sprint before committing to monthly or annual capacity. No automatic renewal. Fixed scope and fee agreed before work begins.</p><Link href={bookingHref} className="adv-button adv-button-black" data-cta="partner-sprint">Scope your first deployment <ArrowUpRight size={17}/></Link></div></div>
+        <p className={styles.note}>Best fit: technology providers with an existing product, paying customers or signed deployment commitments, a technical owner and budget for implementation. Not a lead-generation service, unlimited development subscription or guaranteed deployment count. Delivery milestones, capacity and acceptance criteria are agreed before work begins.</p>
+      </div>
+    </section>
     <section className={styles.section} id="plans">
       <div className="adv-shell">
-        <div className="adv-heading-row"><div><span className="adv-marker">01 / ENGAGEMENT MODELS</span><h2>Capacity that<br/>grows with you.</h2></div><p>Start with a focused workstream, then expand into dedicated or managed delivery. All prices are in USD.</p></div>
+        <div className="adv-heading-row"><div><span className="adv-marker">02 / ENGAGEMENT MODELS</span><h2>Capacity that<br/>grows with you.</h2></div><p>Choose how much of your implementation backlog we take on. Every plan includes the offer stack within agreed capacity. All prices are in USD.</p></div>
         <div className={styles.plans}>
           {plans.map((plan, i) => <article key={plan.name} className={styles.plan}>
             <span className={styles.kicker}>0{i+1} / IMPLEMENTATION PARTNER</span>
@@ -57,14 +74,14 @@ export default function ImplementationPartnersPage() {
     </section>
     <section className="adv-method">
       <div className="adv-shell">
-        <div className="adv-method-heading"><span className="adv-marker">02 / HOW WE WORK</span><h2>From first sprint.<br/><em>To long-term delivery.</em></h2><p>Keep your customer relationships while we work with your team on the engineering behind them.</p></div>
+        <div className="adv-method-heading"><span className="adv-marker">03 / HOW WE WORK</span><h2>From first sprint.<br/><em>To long-term delivery.</em></h2><p>Keep your customer relationships while we work with your team on the engineering behind them.</p></div>
         <div className="adv-steps">{steps.map(([no,title,desc])=><div className="adv-step" key={no}><span>{no} / 04</span><h3>{title}</h3><p>{desc}</p></div>)}</div>
         <div className="adv-method-foot"><span><Check size={14}/> Defined acceptance criteria</span><span><Check size={14}/> Weekly reporting</span><span><Check size={14}/> Model-independent engineering</span></div>
       </div>
     </section>
     <section className={styles.section}>
       <div className="adv-shell">
-        <div className="adv-heading-row"><div><span className="adv-marker">03 / COMMERCIAL CLARITY</span><h2>Before we<br/>start.</h2></div><p>Clear boundaries make long-term partnerships work.</p></div>
+        <div className="adv-heading-row"><div><span className="adv-marker">04 / COMMERCIAL CLARITY</span><h2>Before we<br/>start.</h2></div><p>Clear boundaries make long-term partnerships work.</p></div>
         <div className={styles.faq}>
           {[
             ["Can you work under our brand?", "Yes. White-label delivery and customer-facing participation can be agreed in the engagement, including confidentiality and communication protocols."],
@@ -76,6 +93,6 @@ export default function ImplementationPartnersPage() {
         </div>
       </div>
     </section>
-    <section className="adv-contact"><div className="adv-shell adv-contact-wrap"><span className="adv-marker">04 / START HERE</span><h2>Build with<br/><em>Archangel.</em></h2><div className="adv-contact-row"><p>Tell us about your product, customer deployments and the engineering capacity you need. We will define the right first engagement together.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="partner-bottom">Book a partnership call <ArrowUpRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div></section>
+    <section className="adv-contact"><div className="adv-shell adv-contact-wrap"><span className="adv-marker">05 / START HERE</span><h2>Build with<br/><em>Archangel.</em></h2><div className="adv-contact-row"><p>Tell us about your product, customer deployments and the engineering capacity you need. We will define the right first engagement together.</p><Link href={bookingHref} className="adv-button adv-button-white" data-cta="partner-bottom">Book a partnership call <ArrowUpRight size={18}/></Link></div><div className="adv-contact-bottom"><span>ARCHANGEL COMPANY LIMITED · BANGKOK, THAILAND</span><span>INDEPENDENT BY DESIGN</span></div></div></section>
   </main>;
 }
