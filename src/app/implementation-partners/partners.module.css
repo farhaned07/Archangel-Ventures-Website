@@ -39,3 +39,56 @@
 .secondary{display:flex;gap:12px 24px;flex-wrap:wrap;margin-top:25px}
 @media(max-width:850px){.plans{grid-template-columns:1fr}.stack{grid-template-columns:repeat(2,minmax(0,1fr))}.plan>a{align-self:flex-start}.sprint{grid-template-columns:1fr;gap:25px}}
 @media(max-width:600px){.hero{padding:90px 0 28px}.hero h1{font-size:clamp(44px,12vw,64px);margin-bottom:16px}.eyebrow{font-size:10px;margin-bottom:14px!important}.lead{font-size:18px;margin-bottom:14px!important}.priceLead{font-size:15px;margin-bottom:18px!important}.actions{gap:8px 18px}.actions .adv-button{width:100%;gap:10px}.trust{margin-top:20px;padding-top:13px;font-size:12px}.section{padding:32px 0}.section h2,.closing h2{font-size:34px}.sub{font-size:15px;margin-bottom:18px!important}.stack{grid-template-columns:1fr}.stack>div{padding:14px 0}.stack h3{font-size:19px}.stack p{font-size:14px}.plan{padding:20px}.plan>a{align-self:stretch}.monthly strong,.annual strong{font-size:34px}.closing{padding:32px 0 48px}.closing .adv-button{width:100%;gap:10px}}
+
+/* Compact editorial layout, deliberately scoped to the commercial pages. */
+.site :global(.adv-shell){width:min(calc(100% - 64px),1120px)}
+.site .hero{padding:112px 0 34px}
+.site .hero h1{max-width:930px;font-size:clamp(40px,5.5vw,72px);font-weight:500;letter-spacing:-.055em;line-height:1.08;margin:0 0 17px;text-wrap:balance}
+.site .lead{font-size:18px;max-width:640px;line-height:1.55;margin-bottom:14px!important}
+.site .eyebrow{font-size:10px;letter-spacing:.09em;margin-bottom:14px!important}
+.site .priceLead{font-size:15px;margin-bottom:16px!important}
+.site .actions{gap:12px 22px}
+.site :global(.adv-button){min-height:44px;padding:12px 17px;gap:14px;border-radius:8px;font-size:13px}
+.site .trust{margin-top:22px;padding-top:12px;font-size:12px;line-height:1.5}
+.site .section{padding:32px 0}
+.site .section h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.045em;line-height:1.15;margin-bottom:10px}
+.site .sub{font-size:15px;margin-bottom:18px!important}
+.site .stack>div{padding:16px 0}
+.site .stack h3{font-size:18px;letter-spacing:-.02em}
+.site .stack p{font-size:14px}
+.site .plan{padding:20px}
+.site .plan h3{font-size:23px;letter-spacing:-.03em}
+.site .monthly{padding:15px 0 10px}
+.site .monthly strong,.site .annual strong{font-size:30px;letter-spacing:-.04em}
+.site .annual{padding:10px 12px}
+.site .plan ul{padding:12px 0;gap:7px}
+.site .sprint{padding:28px;gap:24px}
+.site .sprint h3{font-size:29px}
+.site .closing{padding:12px 0 32px}
+.site .secondary{margin-top:0}
+@media(max-width:600px){
+ :global(body:has(main.adv-site) .site-header){height:60px}
+ :global(body:has(main.adv-site) .site-header .nav-inner){height:60px;min-height:0}
+ .site :global(.adv-shell){width:calc(100% - 40px)}
+ .site .hero{padding:80px 0 20px}
+ .site .hero h1{font-size:clamp(31px,8.4vw,40px);line-height:1.12;letter-spacing:-.045em;margin-bottom:14px;text-wrap:initial}
+ .site .eyebrow{font-size:9px;letter-spacing:.055em;margin-bottom:12px!important}
+ .site .lead{font-size:15px;line-height:1.5;margin-bottom:12px!important}
+ .site .priceLead{font-size:14px;margin-bottom:12px!important}
+ .site .actions{display:flex;flex-wrap:wrap;gap:4px 14px}
+ .site .actions :global(.adv-button){width:auto;max-width:100%}
+ .site .actions>a:last-child{font-size:13px;min-height:44px}
+ .site .trust{margin-top:14px;padding-top:10px;font-size:11px;line-height:1.5}
+ .site .section{padding:24px 0}
+ .site .section h2{font-size:27px}
+ .site .sub{font-size:14px;margin-bottom:14px!important}
+ .site .stack>div{padding:11px 0;gap:9px}
+ .site .stack h3{font-size:16px;margin-bottom:3px}
+ .site .stack p{font-size:13px}
+ .site .plans{gap:10px}
+ .site .plan{padding:17px}
+ .site .monthly strong,.site .annual strong{font-size:28px}
+ .site .sprint{padding:20px;gap:16px}
+ .site .sprint h3{font-size:26px}
+ .site .secondary{gap:6px 14px}
+}
