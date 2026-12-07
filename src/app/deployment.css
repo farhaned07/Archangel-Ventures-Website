@@ -730,7 +730,7 @@
 
 /* Precision — isolated commercial design, based on the approved prototype.
    No legacy adv-site selectors are used by CommercialPage. */
-.arch-commercial,body:has(.arch-commercial){--ac-bg:#101113;--ac-surface:#17191b;--ac-text:#f0f1f2;--ac-muted:#a2a6ad;--ac-line:#ffffff18;--ac-accent:#a8cfc0;background:var(--ac-bg);color:var(--ac-text);color-scheme:dark}
+.arch-commercial,body{--ac-bg:#101113;--ac-surface:#17191b;--ac-text:#f0f1f2;--ac-muted:#a2a6ad;--ac-line:#ffffff18;--ac-accent:#a8cfc0;background:var(--ac-bg);color:var(--ac-text);color-scheme:dark}
 .arch-commercial{font-family:var(--font-inter),Arial,sans-serif;font-size:15px;line-height:1.6;overflow:clip}
 .arch-commercial *{box-sizing:border-box}
 .arch-commercial a{text-decoration:none;color:inherit}
@@ -793,21 +793,21 @@
 .ac-pilot p{margin:0;color:var(--ac-muted);font-size:14px}
 .ac-pilot .ac-pilot-price{font-size:16px;color:var(--ac-text);margin-top:9px}
 /* Commercial chrome shares the same canvas, grid and type system. */
-body:has(.arch-commercial) .site-header{height:64px;background:#101113f5;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px);color:#f0f1f2}
-body:has(.arch-commercial) .site-header .nav-inner{height:64px;width:min(1080px,calc(100% - 64px));min-height:0;gap:24px}
-body:has(.arch-commercial) .site-header .wordmark{font-size:18px;letter-spacing:.07em;color:#f0f1f2}
-body:has(.arch-commercial) .desktop-links a{color:#a2a6ad;font-size:13px}
-body:has(.arch-commercial) .desktop-links a:hover{color:#fff}
-body:has(.arch-commercial) .nav-call{color:#f0f1f2;background:transparent;border:1px solid #ffffff26;border-radius:6px;min-height:40px;padding:8px 13px;font-size:13px}
-body:has(.arch-commercial) .site-header .menu-toggle{color:#f0f1f2}
-body:has(.arch-commercial) .mobile-navigation{background:#17191b;color:#f0f1f2}
-body:has(.arch-commercial) .mobile-navigation a,body:has(.arch-commercial) .mobile-navigation p{color:#f0f1f2;border-color:#ffffff18}
-body:has(.arch-commercial) .mobile-navigation .button-primary{background:#e8eae9;color:#151716;border-radius:6px}
-body:has(.arch-commercial) .site-footer{background:#101113;color:#a2a6ad;border-top:1px solid #ffffff18;padding:22px 0 30px}
-body:has(.arch-commercial) .site-footer .page-shell{width:min(1080px,calc(100% - 64px))}
-body:has(.arch-commercial) .site-footer .footer-main{display:none}
-body:has(.arch-commercial) .site-footer .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:0;margin:0;border:0;color:#a2a6ad;font-size:12px}
-body:has(.arch-commercial) .site-footer a{color:#a2a6ad}
+body .site-header{height:64px;background:#101113f5;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px);color:#f0f1f2}
+body .site-header .nav-inner{height:64px;width:min(1080px,calc(100% - 64px));min-height:0;gap:24px}
+body .site-header .wordmark{font-size:18px;letter-spacing:.07em;color:#f0f1f2}
+body .desktop-links a{color:#a2a6ad;font-size:13px}
+body .desktop-links a:hover{color:#fff}
+body .nav-call{color:#f0f1f2;background:transparent;border:1px solid #ffffff26;border-radius:6px;min-height:40px;padding:8px 13px;font-size:13px}
+body .site-header .menu-toggle{color:#f0f1f2}
+body .mobile-navigation{background:#17191b;color:#f0f1f2}
+body .mobile-navigation a,body .mobile-navigation p{color:#f0f1f2;border-color:#ffffff18}
+body .mobile-navigation .button-primary{background:#e8eae9;color:#151716;border-radius:6px}
+body .site-footer{background:#101113;color:#a2a6ad;border-top:1px solid #ffffff18;padding:22px 0 30px}
+body .site-footer .page-shell{width:min(1080px,calc(100% - 64px))}
+body .site-footer .footer-main{display:none}
+body .site-footer .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:0;margin:0;border:0;color:#a2a6ad;font-size:12px}
+body .site-footer a{color:#a2a6ad}
 @media(max-width:800px){
  .ac-hero-grid{grid-template-columns:1fr;gap:30px}
  .ac-diagram{max-width:500px}
@@ -821,9 +821,9 @@ body:has(.arch-commercial) .site-footer a{color:#a2a6ad}
  .ac-plan .ac-button{align-self:flex-start}
 }
 @media(max-width:600px){
- .ac-wrap,body:has(.arch-commercial) .site-header .nav-inner,body:has(.arch-commercial) .site-footer .page-shell{width:calc(100% - 40px)}
- body:has(.arch-commercial) .site-header,body:has(.arch-commercial) .site-header .nav-inner{height:56px}
- body:has(.arch-commercial) .site-header .wordmark{font-size:15px;letter-spacing:.07em}
+ .ac-wrap,body .site-header .nav-inner,body .site-footer .page-shell{width:calc(100% - 40px)}
+ body .site-header,body .site-header .nav-inner{height:56px}
+ body .site-header .wordmark{font-size:15px;letter-spacing:.07em}
  .ac-hero{padding:88px 0 25px}
  .arch-commercial h1{font-size:clamp(29px,9vw,35px);line-height:1.1;margin-bottom:15px}
  .ac-eyebrow{font-size:9px;margin-bottom:15px;letter-spacing:.06em}
@@ -851,3 +851,87 @@ body:has(.arch-commercial) .site-footer a{color:#a2a6ad}
 }
 @media(max-width:350px){.ac-wrap{width:calc(100% - 32px)}.ac-item{padding:11px 8px;gap:5px}}
 @media(prefers-reduced-motion:reduce){.arch-commercial *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Precision shared secondary-page system. Legacy content remains intact. */
+:root{--ac-bg:#101113;--ac-surface:#17191b;--ac-text:#f0f1f2;--ac-muted:#a2a6ad;--ac-line:#ffffff18;--ac-accent:#a8cfc0}
+html body{background:var(--ac-bg);color:var(--ac-text);color-scheme:dark;font-family:var(--font-inter),Arial,sans-serif}
+body .site-header.header-on-dark{background:#101113f5;backdrop-filter:blur(12px)}
+body .site-footer .footer-main{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:32px;margin:0 0 24px;padding:0 0 24px;border-bottom:1px solid var(--ac-line)}
+body .site-footer .footer-main .wordmark{color:var(--ac-text);font-size:16px}
+body .site-footer .footer-main p,body .site-footer .footer-main span,body .site-footer .footer-main a{font-size:12px;line-height:1.6;color:var(--ac-muted)}
+body .site-footer .footer-main nav,body .site-footer .footer-contact{gap:6px}
+body .site-footer .footer-main > div:first-child > p{margin:12px 0}
+body .site-footer .footer-main nav>span,body .site-footer .footer-contact>span{color:var(--ac-text);font-size:11px}
+body .site-footer .footer-bottom{font-size:11px}
+body:has(.arch-commercial) .site-footer .footer-main{display:none}
+body:has(.arch-commercial) .site-footer .footer-bottom{padding-top:0}
+body .site-header .nav-call:hover{background:#ffffff10;color:var(--ac-text)}
+body .mobile-navigation .mobile-nav-top .wordmark{color:var(--ac-text)}
+body .mobile-navigation nav a{font-size:22px;padding:16px 0}
+body .mobile-navigation nav a span{color:var(--ac-accent)}
+body .mobile-navigation .menu-toggle{color:var(--ac-text)!important}
+body .mobile-navigation nav a svg{color:var(--ac-muted)}
+/* Shared page measures and editorial type. */
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page){background:var(--ac-bg);color:var(--ac-text);--adv-paper:var(--ac-bg);--adv-ink:var(--ac-text);--adv-muted:var(--ac-muted);--adv-faint:var(--ac-muted);--adv-line:var(--ac-line);--adv-petrol:var(--ac-accent);--adv-mist:var(--ac-surface)}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.page-shell,.adv-shell){width:min(1080px,calc(100% - 64px));margin-inline:auto}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(h1,h2,h3){color:var(--ac-text);font-weight:500}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) h1{font-size:clamp(36px,4.25vw,62px);line-height:1.09;letter-spacing:-.057em;margin-bottom:20px}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) h2{font-size:clamp(25px,2.8vw,36px);line-height:1.2;letter-spacing:-.045em}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) h3{font-size:18px;line-height:1.3;letter-spacing:-.025em}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.muted,h1 em,h2 em){color:#c0c5c8}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.hero-deck,.adv-service-hero p,.adv-work-hero p,.adv-service-desc,.adv-feature-content>p,.adv-work-note,.prose p,.article-body p,.privacy-lead,.privacy-section-copy,.confirmed-copy,.section-copy,.cap-intro-body p){font-size:15px;line-height:1.65;color:var(--ac-muted)}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.section-label,.adv-marker,.adv-eyebrow,.adv-kicker,.adv-service-no,.route-breadcrumb,.privacy-eyebrow,.confirmed-eyebrow,.cap-kicker,.cap-eyebrow,.cap-supra){font-size:10px;letter-spacing:.08em;color:var(--ac-muted);font-weight:500}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.section-label>span,.adv-service-meta strong,.company-facts dt){color:var(--ac-accent)}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.text-link,.adv-underline-link,.adv-feature-content a,.privacy-back,.privacy-email,.article-body a,.article-sidebar a,.cap-demo-link,.cap-profile-download,.cap-mail){color:var(--ac-accent);font-size:13px}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.button-primary,.button-secondary,.button-light,.adv-button,.aa-pill){display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:9px 15px;border-radius:6px;background:#e8eae9;color:#151716;border:1px solid transparent;font-size:13px;line-height:1.4;font-weight:600;box-shadow:none}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.button-primary,.button-secondary,.button-light,.adv-button,.aa-pill):hover{background:#fff;color:#151716}
+body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(a,button,summary):focus-visible{outline:2px solid var(--ac-accent);outline-offset:4px}
+body main:is(.interior,.adv-site,.cap-page) :is(.page-hero,.adv-service-hero,.adv-work-hero,.cap-hero){padding-top:120px;padding-bottom:40px;background:var(--ac-bg);text-align:left}
+body main:is(.interior,.adv-site,.cap-page) :is(.section-grid,.adv-service-content,.adv-work-stack,.adv-work-third,.adv-models,.adv-services-visual,.adv-contact,.company-section,.closing,.cap-intro,.cap-lab,.cap-evidence,.cap-process,.cap-cta){padding-block:40px;background:var(--ac-bg);border-color:var(--ac-line)}
+body main:is(.interior,.adv-site,.cap-page) :is(.dark-section,.adv-contact,.adv-work-third,.closing){background:var(--ac-surface);color:var(--ac-text);border-color:var(--ac-line)}
+body main:is(.interior,.adv-site,.cap-page) :is(.section-grid,.split-hero,.adv-model-row,.adv-services-visual-grid,.adv-work-third-inner,.closing-grid){gap:32px}
+body main:is(.interior,.adv-site,.cap-page) :is(.booking-panel,.workshop-sheet,.arch-system,.cap-card,.cap-terminal,.article-stats,.enterprise-flow span){background:var(--ac-surface);color:var(--ac-text);border:1px solid var(--ac-line);border-radius:8px;box-shadow:none;padding:24px}
+body main:is(.interior,.adv-site,.cap-page) :is(.booking-panel>p,.sheet-note,.workshop-sheet p,.company-facts dd,.article-byline,.article-stats p,.article-sidebar,.editorial-list p,.editorial-list li>span,.adv-service-meta p,.adv-service-meta li,.arch-system p,.adv-model-row p,.adv-services-visual p,.adv-contact-row>p,.adv-work-third p,.cap-card-description,.cap-lab-note){color:var(--ac-muted);font-size:14px;line-height:1.6}
+body main:is(.interior,.adv-site,.cap-page) :is(.company-facts>div,.editorial-list li,.faq-list details,.adv-service-line,.arch-capability-index,.arch-capability-index a,.arch-system>div,.article-sidebar,.article-stats,.booking-meta,.cap-evidence-list>div){border-color:var(--ac-line)}
+body main:is(.interior,.adv-site,.cap-page) :is(.arch-capability-index a,.company-facts a,.faq-list summary,.booking-meta>span,.sheet-top,.deliverables li,.profile-quote,.article-stats strong,.cap-card-line,.cap-card-body,.cap-process-grid){color:var(--ac-text)}
+body .adv-service-intro{padding-bottom:24px}
+body .adv-service-intro p{font-size:17px;line-height:1.6;color:var(--ac-muted)}
+body .adv-service-line{padding:24px 0;gap:24px}
+body .adv-service-meta{gap:24px}
+body .adv-feature{min-height:0;background:var(--ac-surface);border:1px solid var(--ac-line);border-radius:8px}
+body .adv-feature-content{padding:28px}
+body .adv-feature-content h3{font-size:28px!important;margin:16px 0 10px}
+body .adv-feature-content>small{color:var(--ac-muted);font-size:11px}
+body .adv-feature-content a{margin-bottom:18px}
+body .adv-feature-hanna .adv-feature-screen,body .adv-feature-ops .adv-feature-screen{background:#202426;padding:24px}
+body .adv-product-ui{color-scheme:light}
+body .adv-product-ui :is(h2,h3){color:#20302d!important}
+body .adv-contact h2{margin:16px 0 20px}
+body .adv-contact-row{margin-bottom:24px}
+body .adv-work-note{margin-top:24px}
+body .privacy-inner,body .confirmed-inner{padding-top:110px;padding-bottom:48px}
+body .privacy-heading{margin-bottom:24px}
+body .privacy-body{max-width:760px}
+body .privacy-section{border-color:var(--ac-line);padding-block:18px}
+body .privacy-section-title{font-size:20px!important}
+body .privacy-updated{color:var(--ac-muted)}
+body .cap-page .cap-card,body .cap-page .cap-lab,body .cap-page .cap-process,body .cap-page .cap-cta{background:var(--ac-surface)}
+body .cap-page .cap-card-view{background:#202426;border-color:var(--ac-line)}
+body .cap-page .cap-card-top,body .cap-page .cap-card-flow,body .cap-page .cap-evidence-list{color:var(--ac-muted);border-color:var(--ac-line)}
+@media(max-width:800px){body .site-footer .footer-main{grid-template-columns:1fr 1fr}body .site-footer .footer-main>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){
+ body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.page-shell,.adv-shell){width:calc(100% - 40px)}
+ body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) h1{font-size:clamp(29px,9vw,35px);line-height:1.1}
+ body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) h2{font-size:25px}
+ body main:is(.interior,.privacy-page,.confirmed-page,.adv-site,.cap-page) :is(.hero-deck,.adv-service-hero p,.adv-work-hero p,.prose p,.article-body p){font-size:14px}
+ body main:is(.interior,.adv-site,.cap-page) :is(.page-hero,.adv-service-hero,.adv-work-hero,.cap-hero){padding-top:88px;padding-bottom:24px}
+ body main:is(.interior,.adv-site,.cap-page) :is(.section-grid,.adv-service-content,.adv-work-stack,.adv-work-third,.adv-models,.adv-services-visual,.adv-contact,.company-section,.closing,.cap-intro,.cap-lab,.cap-evidence,.cap-process,.cap-cta){padding-block:27px}
+ body main:is(.interior,.adv-site,.cap-page) :is(.section-grid,.split-hero,.adv-model-row,.adv-services-visual-grid,.adv-work-third-inner,.closing-grid){gap:20px}
+ body main:is(.interior,.adv-site,.cap-page) :is(.booking-panel,.workshop-sheet,.arch-system,.cap-card,.cap-terminal,.article-stats){padding:18px}
+ body .adv-feature-content{padding:20px}
+ body .adv-feature-hanna .adv-feature-screen,body .adv-feature-ops .adv-feature-screen{padding:14px}
+ body .adv-service-line{padding:20px 0;gap:12px}
+ body .adv-service-meta{gap:16px}
+ body .privacy-inner,body .confirmed-inner{padding-top:88px}
+ body .site-footer .footer-main{gap:20px}
+}
