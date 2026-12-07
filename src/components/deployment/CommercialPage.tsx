@@ -35,13 +35,13 @@ export function CommercialPage() {
    </figure>  </div></section>
   <section id="approach" className="ac-section"><div className="ac-wrap" id="offer-stack">
    <div className="ac-section-title"><h2>What you get</h2><p>One engineering partner. From signed deal to live system.</p></div>
-   <div className="ac-visual-stack">{(["assemble","release","operate"] as const).map((kind,i)=><article className="ac-visual-card" key={kind}><div className="ac-card-art"><IsometricArt kind={kind}/><span className="ac-card-index">0{i+1} / 03</span></div><div className="ac-card-copy">{stack.slice(i*2,i*2+2).map(([title,desc])=><div key={title}><h3>{title}</h3><p>{desc}</p></div>)}</div></article>)}</div>
+   <div className="ac-visual-stack" tabIndex={0} role="region" aria-label="Implementation services, scroll horizontally on mobile">{(["assemble","release","operate"] as const).map((kind,i)=><article className="ac-visual-card" key={kind}><div className="ac-card-art"><IsometricArt kind={kind}/><span className="ac-card-index">0{i+1} / 03</span></div><div className="ac-card-copy">{stack.slice(i*2,i*2+2).map(([title,desc])=><div key={title}><h3>{title}</h3><p>{desc}</p></div>)}</div></article>)}</div><p className="ac-swipe-hint">Swipe to explore the service stack <span aria-hidden="true">→</span></p>
   </div></section>
   <section id="plans" className="ac-section"><div className="ac-wrap">
    <div className="ac-section-title"><h2>Pricing</h2><p>All plans include the full service stack above. USD.</p></div>
    <div className="ac-plans">{plans.map(plan=><article className="ac-plan" key={plan.name}>
     <h3>{plan.name}</h3><div className="ac-amount">{plan.monthly}<small> / mo</small></div>
-    <div className="ac-annual">{plan.annual} / yr</div><div className="ac-annual-note">Paid upfront · Save {plan.savings}</div>
+    <div className="ac-annual-block"><div className="ac-annual">{plan.annual}<small> / yr</small></div><div className="ac-annual-note">Paid upfront · Save {plan.savings}</div></div>
     <div className="ac-capacity">Up to {plan.hours} hours/month.</div><p>{plan.text}</p>
     <Link href={bookingHref} className="ac-button ac-outline" data-cta={`commercial-${plan.name.toLowerCase()}`}>Discuss {plan.name} <ArrowUpRight size={14}/></Link>
    </article>)}</div>
