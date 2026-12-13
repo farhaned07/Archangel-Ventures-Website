@@ -5,12 +5,12 @@ export function SignalField() {
  return <div className="ag-signal" aria-hidden="true">
   <svg viewBox="0 0 820 520" fill="none" preserveAspectRatio="xMidYMid meet">
    <defs><linearGradient id="ag-field-light" x1="100" y1="460" x2="680" y2="50" gradientUnits="userSpaceOnUse"><stop stopColor="#40444b" stopOpacity=".15"/><stop offset=".55" stopColor="#a6b4cc" stopOpacity=".9"/><stop offset="1" stopColor="#50545b" stopOpacity=".25"/></linearGradient><radialGradient id="ag-field-depth"><stop stopColor="#5d8dff" stopOpacity=".12"/><stop offset="1" stopColor="#5d8dff" stopOpacity="0"/></radialGradient></defs>
-   <ellipse cx="488" cy="258" rx="300" ry="230" fill="url(#ag-field-depth)"/>
+   <ellipse cx="488" cy="258" rx="300" ry="230" fill="url(#ag-field-depth)"/><g className="ag-scan-field"><path d="M80 0H740" stroke="#5d8dff" strokeOpacity=".23" strokeWidth="1"/><path d="M80 0H740" stroke="#5d8dff" strokeOpacity=".07" strokeWidth="18"/></g>
    <g className="ag-field-grid" stroke="#a3aabb" strokeOpacity=".09" strokeWidth=".65">{Array.from({length:13},(_,i)=><path key={i} d={`M${i*64} 20V500 M0 ${i*40}H820`}/>)}</g>
    <g className="ag-field-stack" stroke="url(#ag-field-light)" strokeWidth="1.1" strokeLinejoin="round">{layers.map((l,i)=><path key={i} d={l.d} opacity={l.opacity}/>)}</g>
    <path d="M197 355 415 20 633 355" stroke="#b7c1d4" strokeOpacity=".75" strokeWidth="1.3"/>
    <path className="ag-field-tracer" d="M197 355 415 20 633 355" stroke="#5d8dff" strokeWidth="2" strokeDasharray="42 760"/>
-   <path d="M197 355H633M415 20V478" stroke="#828998" strokeOpacity=".24" strokeDasharray="3 8"/>
+   <g fill="#9ea8bb" opacity=".65" fontSize="10" fontFamily="monospace"><text x="427" y="39">01 / APEX</text><text x="197" y="377">02 / BASE</text><text x="580" y="377">03 / AXIS</text></g><path d="M197 355H633M415 20V478" stroke="#828998" strokeOpacity=".24" strokeDasharray="3 8"/>
    <circle cx="415" cy="20" r="4" fill="#5d8dff"/><circle className="ag-pulse" cx="415" cy="20" r="12" stroke="#5d8dff"/>
    <g stroke="#a5adbb" strokeOpacity=".6"><path d="M35 62V42h20M765 42h20v20M35 456v20h20M765 476h20v-20"/></g>
   </svg>
