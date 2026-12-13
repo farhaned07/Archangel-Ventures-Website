@@ -1,23 +1,20 @@
 import { Mark } from "./Primitives";
 
 export function SignalField() {
- const lines=Array.from({length:17},(_,i)=>{const y=20+i*19;return `M0 ${y} C180 ${y-12}, 240 ${y+52}, 378 ${205+(i-8)*3} S590 ${y-16}, 820 ${y+6}`;});
- const nodes=[[112,121],[207,250],[332,141],[378,205],[521,253],[652,102],[713,284]];
+ const layers=Array.from({length:19},(_,i)=>{const t=i/18;const x=62+t*270,y=405-t*100;return {d:`M${x} ${y} L${x+218} ${y-335} L${x+436} ${y}`,opacity:.14+t*.28};});
  return <div className="ag-signal" aria-hidden="true">
-  <svg viewBox="0 0 820 400" fill="none" preserveAspectRatio="xMidYMid slice">
-   <defs><pattern id="ag-map-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#fff" strokeOpacity=".065"/></pattern><radialGradient id="ag-map-halo"><stop stopColor="#5D8DFF" stopOpacity=".16"/><stop offset="1" stopColor="#0A0A0A" stopOpacity="0"/></radialGradient><linearGradient id="ag-map-line"><stop stopColor="#5D8DFF" stopOpacity=".05"/><stop offset=".45" stopColor="#9eb9ff" stopOpacity=".9"/><stop offset="1" stopColor="#5D8DFF" stopOpacity=".08"/></linearGradient></defs>
-   <rect width="820" height="400" fill="url(#ag-map-grid)"/>
-   <ellipse cx="378" cy="205" rx="285" ry="180" fill="url(#ag-map-halo)"/>
-   {[52,86,123,165].map(r=><circle key={r} cx="378" cy="205" r={r} stroke="#9aa4b3" strokeOpacity=".17" strokeDasharray={r===123?"3 9":undefined}/>)}
-   <path d="M378 14V386M25 205H795" stroke="#b5c0d0" strokeOpacity=".22" strokeDasharray="3 7"/>
-   <g stroke="#8791a0" strokeWidth=".8" opacity=".4">{lines.map((d,i)=><path key={i} d={d}/>)}</g>
-   <g stroke="url(#ag-map-line)" strokeWidth="1.35">{[3,6,8,10,13].map((i)=><path key={i} d={lines[i]}/>)}</g>
-   <path className="ag-trace" d="M112 121 207 250 378 205 521 253 652 102 713 284" stroke="#5D8DFF" strokeWidth="1.5" strokeDasharray="7 160"/>
-   {nodes.map(([x,y],i)=><g key={i}><circle cx={x} cy={y} r={i===3?6:3} fill={i===3?"#a7bfff":"#747d8e"}/><circle cx={x} cy={y} r={i===3?14:8} stroke={i===3?"#5D8DFF":"#747d8e"} strokeOpacity=".7"/></g>)}
-   <circle className="ag-pulse" cx="378" cy="205" r="24" stroke="#5D8DFF" strokeWidth="1.4"/>
-   <path d="M359 194h-12v-12m62 0v12h-12m-38 22h-12v12m62 0v-12h-12" stroke="#b7c8f4" strokeWidth="1"/>
+  <svg viewBox="0 0 820 520" fill="none" preserveAspectRatio="xMidYMid meet">
+   <defs><linearGradient id="ag-field-light" x1="100" y1="460" x2="680" y2="50" gradientUnits="userSpaceOnUse"><stop stopColor="#40444b" stopOpacity=".15"/><stop offset=".55" stopColor="#a6b4cc" stopOpacity=".9"/><stop offset="1" stopColor="#50545b" stopOpacity=".25"/></linearGradient><radialGradient id="ag-field-depth"><stop stopColor="#5d8dff" stopOpacity=".12"/><stop offset="1" stopColor="#5d8dff" stopOpacity="0"/></radialGradient></defs>
+   <ellipse cx="488" cy="258" rx="300" ry="230" fill="url(#ag-field-depth)"/>
+   <g className="ag-field-grid" stroke="#a3aabb" strokeOpacity=".09" strokeWidth=".65">{Array.from({length:13},(_,i)=><path key={i} d={`M${i*64} 20V500 M0 ${i*40}H820`}/>)}</g>
+   <g className="ag-field-stack" stroke="url(#ag-field-light)" strokeWidth="1.1" strokeLinejoin="round">{layers.map((l,i)=><path key={i} d={l.d} opacity={l.opacity}/>)}</g>
+   <path d="M197 355 415 20 633 355" stroke="#b7c1d4" strokeOpacity=".75" strokeWidth="1.3"/>
+   <path className="ag-field-tracer" d="M197 355 415 20 633 355" stroke="#5d8dff" strokeWidth="2" strokeDasharray="42 760"/>
+   <path d="M197 355H633M415 20V478" stroke="#828998" strokeOpacity=".24" strokeDasharray="3 8"/>
+   <circle cx="415" cy="20" r="4" fill="#5d8dff"/><circle className="ag-pulse" cx="415" cy="20" r="12" stroke="#5d8dff"/>
+   <g stroke="#a5adbb" strokeOpacity=".6"><path d="M35 62V42h20M765 42h20v20M35 456v20h20M765 476h20v-20"/></g>
   </svg>
-  <div className="ag-art-caption"><span><i/> SYSTEMS / SIGNAL FIELD</span><span>FIG. 01 — CONCEPTUAL</span></div>
+  <div className="ag-art-caption"><span><i/> FORM / DEPLOYMENT</span><span>FIG. 01</span></div>
  </div>;
 }
 

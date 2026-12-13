@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { bookingHref } from "@/lib/site";
 import { Mark } from "@/components/mission/Primitives";
-const links=[{href:"/",label:"Home"},{href:"/capabilities",label:"Capabilities"},{href:"/missions",label:"Missions"},{href:"/company",label:"Company"}];
+const links=[{href:"/capabilities",label:"Capabilities"},{href:"/missions",label:"Missions"},{href:"/company",label:"Company"}];
 export function Navbar(){
  const pathname=usePathname(),[open,setOpen]=useState(false),dialog=useRef<HTMLDialogElement>(null);
  useEffect(()=>{const d=dialog.current;if(!d)return;if(open){d.showModal();const before=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{d.close();document.body.style.overflow=before;};}d.close();},[open]);
