@@ -16,9 +16,8 @@ Thailand company registration: ${site.companyRegistrationNumber}
 
 ## Canonical pages
 
-- Services: ${site.url}/services
+- Capabilities: ${site.url}/capabilities
 - Implementation partnerships: ${site.url}/implementation-partners
-- Capability demonstrations: ${site.url}/capabilities
 - Company: ${site.url}/company
 - AI transformation partner in Thailand: ${site.url}/ai-transformation-partner-thailand
 - AI transformation partner in Bangkok: ${site.url}/ai-transformation-partner-bangkok
@@ -26,7 +25,7 @@ Thailand company registration: ${site.companyRegistrationNumber}
 - Thai-language AI transformation page: ${site.url}/th/ai-transformation-partner-thailand
 - AI implementation and 30-day pilot: ${site.url}/ai-transformation
 - Founder profile: ${site.url}/farhan-sabbir
-- Work: ${site.url}/work
+- Missions: ${site.url}/missions
 - Thailand AI 2026 perspective: ${site.url}/insights/ai-transformation-thailand-2026
 
 ## Public identity references

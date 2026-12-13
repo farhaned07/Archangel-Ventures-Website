@@ -6,13 +6,14 @@ export async function GET() {
   const urlList = [
     `${site.url}/`,
     `${site.url}/company`,
+    `${site.url}/capabilities`,
     `${site.url}/farhan-sabbir`,
     `${site.url}/ai-transformation-partner-thailand`,
     `${site.url}/ai-transformation-partner-bangkok`,
     `${site.url}/insights/what-is-an-ai-transformation-partner`,
     `${site.url}/th/ai-transformation-partner-thailand`,
     `${site.url}/ai-transformation`,
-    `${site.url}/work`,
+    `${site.url}/missions`,
     `${site.url}/insights/ai-transformation-thailand-2026`,
   ];
 

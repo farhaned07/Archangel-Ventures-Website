@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 export function GET() {
   const urls = [
     `${site.url}/`,
-    `${site.url}/services`,
+    `${site.url}/capabilities`,
     `${site.url}/company`,
     `${site.url}/farhan-sabbir`,
     `${site.url}/ai-transformation-partner-thailand`,
@@ -11,7 +11,7 @@ export function GET() {
     `${site.url}/insights/what-is-an-ai-transformation-partner`,
     `${site.url}/th/ai-transformation-partner-thailand`,
     `${site.url}/ai-transformation`,
-    `${site.url}/work`,
+    `${site.url}/missions`,
     `${site.url}/insights/ai-transformation-thailand-2026`,
   ];
 

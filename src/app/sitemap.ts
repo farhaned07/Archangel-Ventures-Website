@@ -3,24 +3,25 @@ import { absoluteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-09-21");
+  const redesignDate = new Date("2026-12-14");
 
   return [
     { url: absoluteUrl("/implementation-partners"), lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.95 },
     {
       url: absoluteUrl("/"),
-      lastModified,
+      lastModified: redesignDate,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
-      url: absoluteUrl("/services"),
-      lastModified,
+      url: absoluteUrl("/capabilities"),
+      lastModified: redesignDate,
       changeFrequency: "weekly",
       priority: 0.95,
     },
     {
       url: absoluteUrl("/company"),
-      lastModified,
+      lastModified: redesignDate,
       changeFrequency: "monthly",
       priority: 0.95,
     },
@@ -67,8 +68,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
-      url: absoluteUrl("/work"),
-      lastModified,
+      url: absoluteUrl("/missions"),
+      lastModified: redesignDate,
       changeFrequency: "monthly",
       priority: 0.75,
     },

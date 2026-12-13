@@ -4,68 +4,11 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { bookingHref } from "@/lib/site";
-
-const links = [
-  { href: "/services", label: "Services" },
-  { href: "/implementation-partners#plans", label: "Partnerships" },
-  { href: "/work", label: "Work" },
-  { href: "/company", label: "Company" },
-];
-
-export function Navbar() {
-  const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  const dialog = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    const d = dialog.current;
-    if (!d) return;
-    if (open) {
-      d.showModal();
-      const before = document.body.style.overflow;
-      document.body.style.overflow = "hidden";
-      return () => { d.close(); document.body.style.overflow = before; };
-    }
-    d.close();
-  }, [open]);
-
-  function close() {
-    setOpen(false);
-    document.activeElement instanceof HTMLElement && document.activeElement.blur();
-  }
-
-  return (
-    <>
-      <header className={`site-header ${["/capabilities"].includes(pathname) ? "header-on-dark" : ""}`}>
-        <nav className="page-shell nav-inner" aria-label="Main navigation">
-          <Link href="/" aria-label="Archangel home" className="wordmark">ΛRCHΛNGEL</Link>
-          <div className="desktop-links">
-            {links.map((l) => <Link key={l.href} href={l.href} aria-current={pathname === l.href.split("#")[0] ? "page" : undefined}>{l.label}</Link>)}
-          </div>
-          <Link href={bookingHref} className="nav-call max-md:!hidden" data-cta="nav-opportunity-call">
-            Start a Mission <ArrowUpRight size={16} aria-hidden="true" />
-          </Link>
-          <button type="button" className="menu-toggle" style={{ marginLeft: "auto", width: 44, height: 44, border: 0, background: "transparent", color: "inherit" }} aria-label="Open navigation" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(true)}>
-            <Menu size={28} strokeWidth={1.4} />
-          </button>
-        </nav>
-      </header>
-
-      <dialog ref={dialog} id="mobile-navigation" className="mobile-navigation" aria-label="Navigation" onCancel={close} onClose={() => setOpen(false)}>
-        <div className="mobile-nav-top">
-          <Link href="/" className="wordmark" onClick={close}>ΛRCHΛNGEL</Link>
-          <button type="button" className="menu-toggle" style={{ marginLeft: "auto", width: 44, height: 44, border: 0, background: "transparent", color: "#727873" }} aria-label="Close navigation" onClick={close}>
-            <X size={26} strokeWidth={1.4} />
-          </button>
-        </div>
-        <nav aria-label="Mobile navigation">
-          {links.map((l, i) => <Link key={l.href} href={l.href} onClick={close}><span>0{i + 1}</span>{l.label}<ArrowUpRight size={23} aria-hidden="true" /></Link>)}
-        </nav>
-        <Link href={bookingHref} className="button-primary" data-cta="mobile-nav-opportunity-call" onClick={close}>
-          Start a Mission <ArrowUpRight size={18} aria-hidden="true" />
-        </Link>
-        <p>Archangel Company Limited<br />Bangkok · Thailand BOI promoted</p>
-      </dialog>
-    </>
-  );
+import { Mark } from "@/components/mission/Primitives";
+const links=[{href:"/",label:"Home"},{href:"/capabilities",label:"Capabilities"},{href:"/missions",label:"Missions"},{href:"/company",label:"Company"}];
+export function Navbar(){
+ const pathname=usePathname(),[open,setOpen]=useState(false),dialog=useRef<HTMLDialogElement>(null);
+ useEffect(()=>{const d=dialog.current;if(!d)return;if(open){d.showModal();const before=document.body.style.overflow;document.body.style.overflow="hidden";return()=>{d.close();document.body.style.overflow=before;};}d.close();},[open]);
+ const close=()=>setOpen(false);
+ return <><header className="ag-header"><nav className="ag-shell ag-nav" aria-label="Main navigation"><Link href="/" className="ag-nav-wordmark" aria-label="Archangel home">ΛRCHΛNGEL</Link><div className="ag-nav-links">{links.map(l=><Link key={l.href} href={l.href} aria-current={pathname===l.href?"page":undefined}>{l.label}</Link>)}</div><Link href={bookingHref} className="ag-nav-cta" data-cta="nav-opportunity-call">Start a Mission <ArrowUpRight size={15}/></Link><button className="ag-menu-button" type="button" aria-label="Open navigation" aria-expanded={open} aria-controls="ag-mobile-menu" onClick={()=>setOpen(true)}><Menu size={25} strokeWidth={1.5}/></button></nav></header><dialog ref={dialog} id="ag-mobile-menu" className="ag-mobile-menu" aria-label="Navigation" onCancel={close} onClose={close}><div className="ag-mobile-top"><Link href="/" className="ag-nav-wordmark" onClick={close}>ΛRCHΛNGEL</Link><button type="button" aria-label="Close navigation" onClick={close}><X size={26}/></button></div><nav>{links.map((l,i)=><Link href={l.href} key={l.href} onClick={close}><span>0{i+1}</span>{l.label}<ArrowUpRight size={23}/></Link>)}</nav><Link href={bookingHref} className="ag-button" onClick={close} data-cta="mobile-nav-opportunity-call">Start a Mission <ArrowUpRight size={17}/></Link><p><Mark/> Bangkok · Southeast Asia</p></dialog></>;
 }

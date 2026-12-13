@@ -6,10 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { ConsentBanner } from "@/components/analytics/ConsentBanner";
 import { AnalyticsEvents } from "@/components/analytics/AnalyticsEvents";
 import { absoluteUrl, site } from "@/lib/site";
-import "./globals.css";
-import "./atelier.css";
-import "./atelier-more.css";
-import "./deployment.css";
+import "./system.css";
 
 const inter = localFont({
   src: [
@@ -81,7 +78,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           gtag('set', 'ads_data_redaction', true);
         `}</Script> : null}
       </head>
-      <body className={`${inter.variable} min-h-screen antialiased`}>
+      <body className={inter.variable}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         {hasGtm ? <><Script id="google-tag-manager" strategy="afterInteractive">{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
