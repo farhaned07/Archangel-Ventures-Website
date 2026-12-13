@@ -1,5 +1,2 @@
-import "../globals.css";
-import "../atelier.css";
-import "../atelier-more.css";
-import "../deployment.css";
+import "./archive.css";
 export default function ArchiveLayout({children}:{children:React.ReactNode}){return children;}

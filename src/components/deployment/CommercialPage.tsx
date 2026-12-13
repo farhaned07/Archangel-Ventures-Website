@@ -1,52 +1,10 @@
-import Link from "next/link";
-import { ArrowUpRight, ArrowDown } from "lucide-react";
-import { bookingHref } from "@/lib/site";
-import { IsometricArt } from "./IsometricArt";
-
-
-const stack = [
- ["Scope","Scope and acceptance criteria"],
- ["Build","AI agents, APIs, and CRM integrations"],
- ["Test","Evaluation, regression, and release checks"],
- ["Deploy","Production rollout and documentation"],
- ["Support","Monitoring, fixes, and backlog"],
- ["Manage","Weekly reporting and white-label option"],
-];
-const plans = [
- {name:"Embedded", monthly:"$5,000", annual:"$55,000", savings:"$5,000", hours:60, text:"One focused backlog.", extra:"Shared delivery capacity"},
- {name:"Dedicated", monthly:"$12,000", annual:"$135,000", savings:"$9,000", hours:180, text:"Multiple customer deployments.", extra:"Named implementation lead"},
- {name:"Managed", monthly:"$25,000", annual:"$285,000", savings:"$15,000", hours:400, text:"An external implementation team.", extra:"Multidisciplinary delivery team"},
-];
-
-export function CommercialPage() {
- return <main id="main-content" className="arch-commercial">
-  <section className="ac-hero"><div className="ac-wrap ac-hero-grid">
-   <div>
-    <p className="ac-eyebrow">FORWARD-DEPLOYED ENGINEERING · BANGKOK</p>
-    <h1>Your product.<br/><span>Our deployment capability.</span></h1>
-    <p className="ac-lead">Embedded engineering for technology partners. Deployed in your customers’ environments, under your brand if required.</p>
-    <p className="ac-price">From <strong>$5,000/month</strong></p>
-    <div className="ac-actions"><Link href={bookingHref} className="ac-button" data-cta="commercial-hero">Start a Mission <ArrowUpRight size={15}/></Link><a href="#plans" className="ac-secondary">See plans <ArrowDown size={14}/></a></div>
-    <p className="ac-trust">AI platforms · SaaS · Automation partners</p>
-   </div>
-   <figure className="ac-hero-visual" aria-label="Illustrative flow from AI product through Archangel to customer environment">
-     <IsometricArt kind="hero"/>
-     <figcaption><span>Your AI product</span><span>Archangel</span><span>Customer systems</span></figcaption>
-   </figure>  </div></section>
-  <section id="approach" className="ac-section"><div className="ac-wrap" id="offer-stack">
-   <div className="ac-section-title"><h2>Deployment capability</h2><p>From scope to operation.</p></div>
-   <div className="ac-visual-stack" tabIndex={0} role="region" aria-label="Implementation services, scroll horizontally on mobile">{(["assemble","release","operate"] as const).map((kind,i)=><article className="ac-visual-card" key={kind}><div className="ac-card-art"><IsometricArt kind={kind}/><span className="ac-card-index">0{i+1} / 03</span></div><div className="ac-card-copy">{stack.slice(i*2,i*2+2).map(([title,desc])=><div key={title}><h3>{title}</h3><p>{desc}</p></div>)}</div></article>)}</div><p className="ac-swipe-hint">Swipe to explore the service stack <span aria-hidden="true">→</span></p>
-  </div></section>
-  <section id="plans" className="ac-section"><div className="ac-wrap">
-   <div className="ac-section-title"><h2>Pricing</h2><p>All plans include the full service stack above. USD.</p></div>
-   <div className="ac-plans">{plans.map(plan=><article className="ac-plan" key={plan.name}>
-    <h3>{plan.name}</h3><div className="ac-amount">{plan.monthly}<small> / mo</small></div>
-    <div className="ac-annual-block"><div className="ac-annual">{plan.annual}<small> / yr</small></div><div className="ac-annual-note">Paid upfront · Save {plan.savings}</div></div>
-    <div className="ac-capacity">Up to {plan.hours} hours/month.</div><p>{plan.text}</p>
-    <Link href={bookingHref} className="ac-button ac-outline" data-cta={`commercial-${plan.name.toLowerCase()}`}>Discuss {plan.name} <ArrowUpRight size={14}/></Link>
-   </article>)}</div>
-   <details className="ac-terms"><summary>Capacity, billing and contract terms</summary><p>Monthly plans are billed monthly. Annual plans are paid upfront, with locked pricing, quarterly planning and monthly capacity allocation. Rollover, additional hours, taxes, support windows, data access, IP and service levels are agreed in the contract. Infrastructure and model usage fees are excluded. Subject to availability and signed scope. No guaranteed deployment count.</p></details>
-  </div></section>
-  <section className="ac-section"><div className="ac-wrap"><div className="ac-pilot"><div><h2>Start with one customer.</h2><p>Fixed-scope implementation sprint.</p><p className="ac-pilot-price">From $2,500.</p><p>Clear milestones. No lock-in.</p></div><Link href={bookingHref} className="ac-button" data-cta="commercial-sprint">Start a Mission <ArrowUpRight size={15}/></Link></div></div></section>
- </main>;
-}
+import { Index, MissionLink } from "@/components/mission/Primitives";
+import { SystemDiagram } from "@/components/mission/Artwork";
+const stack=[["Scope","Scope and acceptance criteria"],["Build","AI agents, APIs and CRM integrations"],["Test","Evaluation, regression and release checks"],["Deploy","Production rollout and documentation"],["Support","Monitoring, fixes and backlog"],["Manage","Weekly reporting and white-label option"]];
+const plans=[{name:"Embedded",monthly:"$5,000",annual:"$55,000",savings:"$5,000",hours:60,text:"One focused backlog."},{name:"Dedicated",monthly:"$12,000",annual:"$135,000",savings:"$9,000",hours:180,text:"Multiple customer deployments."},{name:"Managed",monthly:"$25,000",annual:"$285,000",savings:"$15,000",hours:400,text:"An external implementation team."}];
+export function CommercialPage(){return <main id="main-content" className="ag-page ag-partners">
+<section className="ag-subhero"><div className="ag-shell"><Index number="01">TECHNOLOGY PARTNERSHIPS</Index><div className="ag-subhero-grid"><h1>Your product.<br/> Our deployment capability.</h1><div><p>Embedded engineering for technology partners. Deployed in your customers’ environments, under your brand if required.</p><MissionLink cta="commercial-hero"/><p className="ag-small">AI platforms · SaaS · Automation partners</p></div></div></div></section>
+<section className="ag-section" id="approach"><div className="ag-shell" id="offer-stack"><div className="ag-section-head"><div><Index number="02">DELIVERY</Index><h2>Deployment capability.</h2></div><p className="ag-muted">From scope to operation.</p></div><div className="ag-partner-stack">{["embed","integration","automation"].map((kind,i)=><article key={kind}><SystemDiagram kind={kind}/><div>{stack.slice(i*2,i*2+2).map(([title,copy])=><section key={title}><h3>{title}</h3><p>{copy}</p></section>)}</div></article>)}</div></div></section>
+<section className="ag-section" id="plans"><div className="ag-shell"><div className="ag-section-head"><div><Index number="03">ONGOING CAPACITY</Index><h2>Partnership plans.</h2></div><p className="ag-muted">All plans include the full delivery stack. USD.</p></div><div className="ag-engagements">{plans.map((plan,i)=><article key={plan.name}><span className="ag-mono">0{i+1} / 03</span><div><h3>{plan.name}</h3><p>{plan.text} Up to {plan.hours} hours/month.</p><small>Annual payment: {plan.annual} · Save {plan.savings}</small></div><div className="ag-engagement-price"><strong>{plan.monthly}/month</strong><MissionLink secondary cta={"commercial-"+plan.name.toLowerCase()}>Discuss {plan.name}</MissionLink></div></article>)}</div><details className="ag-partner-terms"><summary>Capacity, billing and contract terms</summary><p>Monthly plans are billed monthly. Annual plans are paid upfront, with locked pricing, quarterly planning and monthly capacity allocation. Rollover, additional hours, taxes, support windows, data access, IP and service levels are agreed in the contract. Infrastructure and model usage fees are excluded. Subject to availability and signed scope. No guaranteed deployment count.</p></details></div></section>
+<section className="ag-section"><div className="ag-shell ag-section-head"><div><Index number="04">FIRST DEPLOYMENT</Index><h2>Start with one customer.</h2><p className="ag-muted">Fixed-scope implementation sprint. From $2,500. Clear milestones. No lock-in.</p></div><MissionLink cta="commercial-sprint"/></div></section>
+</main>}
