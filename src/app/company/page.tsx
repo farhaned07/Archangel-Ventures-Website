@@ -9,7 +9,7 @@ import {
 } from "@/components/editorial/Elements";
 
 export const metadata: Metadata = {
-  title: "Archangel Company Limited Thailand | Software & AI Company Bangkok",
+  title: "Archangel Company Limited | Bangkok",
   description:
     "Archangel Company Limited is a Bangkok-based, Thailand-registered and BOI-promoted software and AI company led by founder Farhan Sabbir.",
   alternates: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Archangel Company Limited | Bangkok, Thailand",
     description:
-      "Bangkok-based software and AI implementation company building working systems for business operations.",
+      "Forward deployed engineering. Bangkok · Southeast Asia.",
     url: "/company",
     type: "website",
     locale: "en_TH",
@@ -85,8 +85,7 @@ export default function CompanyPage() {
           <span className="muted">Company Limited.</span>
         </h1>
         <p className="hero-deck">
-          A Bangkok-based technology and AI implementation company. We design
-          and build intelligent workflows, software products and digital experiences.
+          Engineering capability for critical missions. Based in Bangkok, working across Southeast Asia.
         </p>
         <div className="hero-actions">
           <TextLink href="/services">
@@ -120,21 +119,15 @@ export default function CompanyPage() {
           <div>
             <SectionLabel number="02">Identity</SectionLabel>
             <h2>
-              One company.
-              <br />
-              <span className="muted">One public identity.</span>
+              Independent by design.
             </h2>
           </div>
           <div className="prose">
             <p>
-              Archangel Company Limited is the Thailand company behind this
-              website and the work led by Founder & Executive Director Farhan
-              Sabbir.
+              Archangel is a Thailand-registered, BOI-promoted company led by Founder & Executive Director Farhan Sabbir.
             </p>
             <p>
-              The company is registered in Thailand and operates from Bangkok.
-              Its work spans AI implementation, software product engineering,
-              digital platforms and workflow automation.
+              Our work spans engineering, intelligent systems, integration and automation.
             </p>
             <TextLink href="/farhan-sabbir">Meet Farhan Sabbir</TextLink>
           </div>
@@ -171,7 +164,7 @@ export default function CompanyPage() {
           </div>
           <div>
             <dt>Primary work</dt>
-            <dd>AI implementation, product engineering & digital platforms</dd>
+            <dd>Forward deployed engineering, intelligent systems & integration</dd>
           </div>
         </dl>
       </section>
@@ -180,28 +173,23 @@ export default function CompanyPage() {
         <div>
           <SectionLabel number="04">What we do</SectionLabel>
           <h2>
-            Find the work.
-            <br />
-            Build the change.
+            Close to the problem.
           </h2>
         </div>
         <div className="prose">
           <h3>AI implementation</h3>
           <p>
-            We work with process owners to scope one valuable workflow,
-            build a working AI system and measure the operating result.
-            Begin with a free fit call or a scoped 30-day pilot.
+            Applied intelligence built for operational environments.
           </p>
           <h3>Software products and digital experiences</h3>
           <p>
-            We design prototypes, custom software, customer-facing applications,
-            and digital platforms alongside our applied AI work.
+            Software and systems engineered for real use.
           </p>
           <TextLink href="/work">Explore our work</TextLink>
         </div>
       </section>
 
-      <Closing title="Tell us what you need built." />
+      <Closing title="When the mission matters, Archangel deploys." />
     </main>
   );
 }

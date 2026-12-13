@@ -33,7 +33,7 @@ export function TextLink({
 }
 
 export function Closing({
-  title = "Where is work costing you more than it should?",
+  title = "Capability over consultancy.",
 }: {
   title?: string;
 }) {
@@ -41,20 +41,19 @@ export function Closing({
     <section className="closing">
       <div className="page-shell closing-grid">
         <div>
-          <SectionLabel number="↗">Start a conversation</SectionLabel>
+          <SectionLabel number="↗">Start a Mission</SectionLabel>
           <h2>{title}</h2>
         </div>
         <div className="closing-action">
           <p>
-            Bring one workflow. In 15 minutes, we’ll explore whether there is a
-            useful next step.
+            When the mission matters, Archangel deploys.
           </p>
           <Link
             href={bookingHref}
             className="button-primary"
             data-cta="closing-opportunity-call"
           >
-            Book an AI Opportunity Call
+            Start a Mission
             <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
         </div>
@@ -70,7 +69,7 @@ export function WorkshopSummary() {
         <div>
           <SectionLabel number="03">Start with delivery</SectionLabel>
           <h2>A working system.<br /><span className="muted">Not another AI report.</span></h2>
-          <p className="section-copy">Choose one high-value workflow. We scope it, implement a bounded AI pilot, test it with your team and measure the operating result.</p>
+          <p className="section-copy">One workflow. A working pilot. Measurable results.</p>
           <TextLink href="/ai-transformation">How implementation works</TextLink>
         </div>
         <div className="workshop-sheet">

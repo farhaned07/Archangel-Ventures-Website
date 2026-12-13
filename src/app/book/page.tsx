@@ -4,7 +4,7 @@ import Link from "next/link";
 import { emailHref, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Start a Technology Project | Book a Free Fit Call | Archangel",
+  title: "Start a Mission | Archangel",
   description:
     "Book a free 15-minute fit call with Archangel about your AI implementation, software product, prototype or digital platform project.",
   alternates: {
@@ -23,16 +23,14 @@ export default function BookPage() {
       <section className="page-hero page-shell split-hero">
         <div>
           <Link href="/" className="route-breadcrumb">
-            Archangel / Start a conversation
+            Archangel / Start a Mission
           </Link>
           <SectionLabel number="01">Free 15-minute fit call</SectionLabel>
           <h1>
-            A free 15-minute call.
-            <br />
-            <span className="muted">A clear delivery plan starts here.</span>
+            Start a Mission.
           </h1>
           <p className="hero-deck">
-            Bring your customer implementation backlog or enterprise workflow. We’ll discuss the scope, technical dependencies, decision timeline and whether a paid sprint or ongoing partnership is a fit.
+            A 15-minute conversation to understand your mission, constraints and next step.
           </p>
           <div className="booking-meta">
             <span>
@@ -47,7 +45,7 @@ export default function BookPage() {
         </div>
         <div className="booking-panel">
           <SectionLabel number="↗">Choose your time</SectionLabel>
-          <h2>Meet with Archangel.</h2>
+          <h2>Choose a time.</h2>
           <p>
             Your call is with Farhan Sabbir,
             <br />
@@ -67,11 +65,10 @@ export default function BookPage() {
             </a>
           )}
           <p>
-            Choose an available time on Google Calendar. Your invitation will
-            include the meeting details.
+            Meeting details are included in your calendar invitation.
           </p>
           <a href={emailHref} className="text-link" data-cta="booking-email">
-            Prefer to arrange it by email?
+            Arrange by email
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
@@ -79,15 +76,14 @@ export default function BookPage() {
       <section className="page-shell section-grid">
         <div>
           <SectionLabel number="02">Before the call</SectionLabel>
-          <h2>Bring one deployment or workflow.</h2>
+          <h2>Define the mission.</h2>
         </div>
         <div className="prose">
           <p>
-            What is blocking delivery? Which systems need to connect? Who owns the technical decisions, and what would count as a successful first milestone?
+            The challenge. The environment. The outcome.
           </p>
           <p>
-            A simple description is enough to begin. You do not need to prepare
-            a presentation or share sensitive documents.
+            No presentation or sensitive documents required.
           </p>
           <p>Archangel Company Limited · Bangkok · Thailand BOI promoted</p>
         </div>

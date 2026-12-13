@@ -41,11 +41,11 @@ export default function AITransformationPage() {
       <section className="page-hero page-shell split-hero">
         <div>
           <SectionLabel number="01">AI implementation / Bangkok · Thailand</SectionLabel>
-          <h1>From a real problem.<br /><span className="muted">To a working system.</span></h1>
-          <p className="hero-deck">You bring an operational problem and someone who owns it. We redesign the workflow, build the AI system, test it with your team and measure what changes.</p>
+          <h1>Intelligence, deployed.</h1>
+          <p className="hero-deck">One operational challenge. A working system. A measured outcome.</p>
           <div className="hero-actions">
             <Link href={bookingHref} className="button-primary" data-cta="implementation-hero-call">
-              Discuss your implementation <ArrowRight size={18} aria-hidden="true" />
+              Start a Mission <ArrowRight size={18} aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -64,7 +64,7 @@ export default function AITransformationPage() {
       </section>
       <section className="dark-section">
         <div className="page-shell section-grid">
-          <div><SectionLabel number="02">The engagement</SectionLabel><h2>We build.<br /><span className="muted">You see what changes.</span></h2></div>
+          <div><SectionLabel number="02">The engagement</SectionLabel><h2>From scope to deployment.</h2></div>
           <ol className="editorial-list">
             {steps.map(([title,copy],i)=><li key={title}><span>0{i+1}</span><div><h3>{title}</h3><p>{copy}</p></div></li>)}
           </ol>
@@ -81,10 +81,10 @@ export default function AITransformationPage() {
         </div>
       </section>
       <section className="page-shell section-grid">
-        <div><SectionLabel number="04">Fit</SectionLabel><h2>Bring the process owner.<br /><span className="muted">Not a slide deck.</span></h2></div>
+        <div><SectionLabel number="04">Fit</SectionLabel><h2>Close to the problem.</h2></div>
         <div className="prose"><p>We work best with teams that already have a workflow worth changing, a decision-maker, a real data sample and the ability to test the result. We measure time, accuracy, throughput, quality or cost against the current process; savings are not promised before the baseline is known.</p><p>Not every process needs AI. We recommend simpler automation when it can solve the problem more reliably.</p></div>
       </section>
-      <Closing title="Tell us what needs to work better." />
+      <Closing title="When the mission matters, Archangel deploys." />
     </main>
   );
 }

@@ -3,9 +3,9 @@ import { CalendarCheck2, Video } from "lucide-react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Your AI Opportunity Call | Archangel",
+  title: "Your Mission Call | Archangel",
   description:
-    "Check your Google Calendar invitation for your AI Opportunity Call with Archangel.",
+    "Check your Google Calendar invitation for your call with Archangel.",
   alternates: { canonical: "/book/confirmed" },
   robots: {
     index: false,
@@ -24,14 +24,12 @@ export default function BookingConfirmedPage() {
           <div className="confirmed-icon">
             <CalendarCheck2 className="confirmed-icon-svg" />
           </div>
-          <p className="eyebrow confirmed-eyebrow">AI Opportunity Call</p>
+          <p className="eyebrow confirmed-eyebrow">Mission call</p>
           <h1 className="confirmed-title">
             Check your invitation.
           </h1>
           <p className="confirmed-copy">
-            If you completed your booking on Google Calendar, check your inbox
-            for the invitation and Google Meet link. Bring one workflow that
-            feels slower, more manual or more expensive than it should be.
+            If you completed your booking, check your inbox for the calendar invitation and Google Meet link.
           </p>
 
           <div className="confirmed-meta">

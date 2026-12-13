@@ -95,9 +95,7 @@ export default function ThaiAITransformationPage() {
           <span className="muted">ให้เป็นผลลัพธ์ของธุรกิจ</span>
         </h1>
         <p className="hero-deck">
-          Archangel Company Limited ช่วยองค์กรในประเทศไทยปรับขั้นตอนการทำงานที่มีต้นทุนสูง
-          และพัฒนาระบบ AI ที่ใช้งานได้จริง เริ่มจากการพูดคุยเบื้องต้นฟรีและโครงการนำร่อง 30 วัน
-          โดยกำหนดขอบเขตและตัวชี้วัดร่วมกันก่อนเริ่มงาน
+          Archangel Company Limited พัฒนาระบบ AI สำหรับการทำงานจริงในองค์กร เริ่มจากโครงการนำร่อง 30 วัน พร้อมขอบเขตและตัวชี้วัดที่ชัดเจน
         </p>
         <div className="hero-actions">
           <Link href="/ai-transformation" className="button-primary">

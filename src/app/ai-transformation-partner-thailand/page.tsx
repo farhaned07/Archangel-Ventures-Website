@@ -149,22 +149,17 @@ export default function AITransformationPartnerThailandPage() {
           AI transformation partner / Bangkok · Thailand
         </SectionLabel>
         <h1>
-          From AI ambition
-          <br />
-          <span className="muted">to operating value.</span>
+          AI transformation, deployed.
         </h1>
         <p className="hero-deck">
-          Archangel is an AI transformation partner in Bangkok, Thailand.
-          We work with management teams to turn expensive workflows into working
-          AI systems. Start with a free fit call, a scoped paid pilot and
-          measurable results before committing to a full rollout.
+          Archangel is an AI transformation partner in Bangkok, Thailand. Embedded engineering for operational challenges. Start with one scoped pilot.
         </p>
         <div className="hero-actions">
           <Link href="/ai-transformation" className="button-primary">
             Explore the 30-day pilot
             <ArrowRight size={18} aria-hidden="true" />
           </Link>
-          <TextLink href={bookingHref}>Discuss an implementation</TextLink>
+          <TextLink href={bookingHref}>Start a Mission</TextLink>
         </div>
       </section>
       <section className="dark-section">
@@ -172,11 +167,7 @@ export default function AITransformationPartnerThailandPage() {
           <div>
             <SectionLabel number="02">One connected engagement</SectionLabel>
             <h2>
-              Business judgment.
-              <br />
-              Engineering.
-              <br />
-              <span className="muted">Same table.</span>
+              Close to the problem.
             </h2>
           </div>
           <ol className="editorial-list">

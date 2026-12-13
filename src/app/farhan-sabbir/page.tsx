@@ -81,7 +81,7 @@ export default function FarhanSabbirPage() {
         <SectionLabel number="01">Founder & Executive Director</SectionLabel>
         <h1>Farhan Sabbir.</h1>
         <p className="hero-deck">
-          Technology & AI Implementation Partner in Thailand.
+          Forward Deployed Engineering · Bangkok.
           <br />
           Founder & Executive Director of Archangel Company Limited.
         </p>
@@ -111,8 +111,7 @@ export default function FarhanSabbirPage() {
       <section className="dark-section">
         <div className="page-shell">
           <p className="profile-quote">
-            The work matters more than the AI pitch. Find the bottleneck,
-            build the system and measure what changes.
+            The best engineering happens where decisions are made and consequences are real.
           </p>
           <cite>Our starting point · Archangel</cite>
         </div>
@@ -128,9 +127,7 @@ export default function FarhanSabbirPage() {
         </div>
         <div className="prose">
           <p>
-            Farhan leads Archangel across product, implementation and client
-            work. His focus is taking an operating problem or product idea through
-            design, engineering, launch and a measurable result.
+            Farhan leads Archangel’s engineering, product development and implementation work.
           </p>
           <p>
             That work includes software product development, intelligent workflows,
@@ -144,7 +141,7 @@ export default function FarhanSabbirPage() {
           <TextLink href="/work">Explore Archangel’s work</TextLink>
         </div>
       </section>
-      <Closing title="Let’s look at the work." />
+      <Closing title="When the mission matters, Archangel deploys." />
     </main>
   );
 }

@@ -5,17 +5,17 @@ import { IsometricArt } from "./IsometricArt";
 
 
 const stack = [
- ["Scope","Clear deployment blueprint and acceptance criteria"],
+ ["Scope","Scope and acceptance criteria"],
  ["Build","AI agents, APIs, and CRM integrations"],
  ["Test","Evaluation, regression, and release checks"],
- ["Deploy","Production rollout + documentation"],
+ ["Deploy","Production rollout and documentation"],
  ["Support","Monitoring, fixes, and backlog"],
  ["Manage","Weekly reporting and white-label option"],
 ];
 const plans = [
  {name:"Embedded", monthly:"$5,000", annual:"$55,000", savings:"$5,000", hours:60, text:"One focused backlog.", extra:"Shared delivery capacity"},
  {name:"Dedicated", monthly:"$12,000", annual:"$135,000", savings:"$9,000", hours:180, text:"Multiple customer deployments.", extra:"Named implementation lead"},
- {name:"Managed", monthly:"$25,000", annual:"$285,000", savings:"$15,000", hours:400, text:"We become your external implementation team.", extra:"Multidisciplinary delivery team"},
+ {name:"Managed", monthly:"$25,000", annual:"$285,000", savings:"$15,000", hours:400, text:"An external implementation team.", extra:"Multidisciplinary delivery team"},
 ];
 
 export function CommercialPage() {
@@ -23,18 +23,18 @@ export function CommercialPage() {
   <section className="ac-hero"><div className="ac-wrap ac-hero-grid">
    <div>
     <p className="ac-eyebrow">FORWARD-DEPLOYED ENGINEERING · BANGKOK</p>
-    <h1>You sell AI.<br/><span>We make it work for your customers.</span></h1>
-    <p className="ac-lead">We take your product, deploy it into real customer environments, integrate it with their systems, and hand it over working — under your brand if you want.</p>
+    <h1>Your product.<br/><span>Our deployment capability.</span></h1>
+    <p className="ac-lead">Embedded engineering for technology partners. Deployed in your customers’ environments, under your brand if required.</p>
     <p className="ac-price">From <strong>$5,000/month</strong></p>
-    <div className="ac-actions"><Link href={bookingHref} className="ac-button" data-cta="commercial-hero">Book a 15-minute call <ArrowUpRight size={15}/></Link><a href="#plans" className="ac-secondary">See plans <ArrowDown size={14}/></a></div>
-    <p className="ac-trust">Built for AI platforms, SaaS companies, and automation agencies.</p>
+    <div className="ac-actions"><Link href={bookingHref} className="ac-button" data-cta="commercial-hero">Start a Mission <ArrowUpRight size={15}/></Link><a href="#plans" className="ac-secondary">See plans <ArrowDown size={14}/></a></div>
+    <p className="ac-trust">AI platforms · SaaS · Automation partners</p>
    </div>
    <figure className="ac-hero-visual" aria-label="Illustrative flow from AI product through Archangel to customer environment">
      <IsometricArt kind="hero"/>
      <figcaption><span>Your AI product</span><span>Archangel</span><span>Customer systems</span></figcaption>
    </figure>  </div></section>
   <section id="approach" className="ac-section"><div className="ac-wrap" id="offer-stack">
-   <div className="ac-section-title"><h2>What you get</h2><p>One engineering partner. From signed deal to live system.</p></div>
+   <div className="ac-section-title"><h2>Deployment capability</h2><p>From scope to operation.</p></div>
    <div className="ac-visual-stack" tabIndex={0} role="region" aria-label="Implementation services, scroll horizontally on mobile">{(["assemble","release","operate"] as const).map((kind,i)=><article className="ac-visual-card" key={kind}><div className="ac-card-art"><IsometricArt kind={kind}/><span className="ac-card-index">0{i+1} / 03</span></div><div className="ac-card-copy">{stack.slice(i*2,i*2+2).map(([title,desc])=><div key={title}><h3>{title}</h3><p>{desc}</p></div>)}</div></article>)}</div><p className="ac-swipe-hint">Swipe to explore the service stack <span aria-hidden="true">→</span></p>
   </div></section>
   <section id="plans" className="ac-section"><div className="ac-wrap">
@@ -47,6 +47,6 @@ export function CommercialPage() {
    </article>)}</div>
    <details className="ac-terms"><summary>Capacity, billing and contract terms</summary><p>Monthly plans are billed monthly. Annual plans are paid upfront, with locked pricing, quarterly planning and monthly capacity allocation. Rollover, additional hours, taxes, support windows, data access, IP and service levels are agreed in the contract. Infrastructure and model usage fees are excluded. Subject to availability and signed scope. No guaranteed deployment count.</p></details>
   </div></section>
-  <section className="ac-section"><div className="ac-wrap"><div className="ac-pilot"><div><h2>Start with one customer.</h2><p>Fixed-scope implementation sprint.</p><p className="ac-pilot-price">From $2,500.</p><p>Clear milestones. No lock-in.</p></div><Link href={bookingHref} className="ac-button" data-cta="commercial-sprint">Talk to us about a pilot <ArrowUpRight size={15}/></Link></div></div></section>
+  <section className="ac-section"><div className="ac-wrap"><div className="ac-pilot"><div><h2>Start with one customer.</h2><p>Fixed-scope implementation sprint.</p><p className="ac-pilot-price">From $2,500.</p><p>Clear milestones. No lock-in.</p></div><Link href={bookingHref} className="ac-button" data-cta="commercial-sprint">Start a Mission <ArrowUpRight size={15}/></Link></div></div></section>
  </main>;
 }

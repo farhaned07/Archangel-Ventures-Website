@@ -140,13 +140,10 @@ export default function AITransformationPartnerBangkokPage() {
           <span className="muted">close to the work.</span>
         </h1>
         <p className="hero-deck">
-          Archangel Company Limited is a Bangkok-based AI transformation
-          partner. We work with management teams to identify expensive work,
-          redesign the workflow, implement a working AI system and measure the
-          result. Start with one bounded paid pilot.
+          Archangel is a Bangkok-based AI transformation partner. Embedded engineering. Working systems. Measurable outcomes.
         </p>
         <div className="hero-actions">
-          <TextLink href={bookingHref}>Discuss an implementation</TextLink>
+          <TextLink href={bookingHref}>Start a Mission</TextLink>
           <TextLink href="/ai-transformation">
             Explore the 30-day implementation pilot
           </TextLink>
@@ -158,9 +155,7 @@ export default function AITransformationPartnerBangkokPage() {
           <div>
             <SectionLabel number="02">Why local matters</SectionLabel>
             <h2>
-              Strategy is easier
-              <br />
-              <span className="muted">when you can see the workflow.</span>
+              Close to the problem.
             </h2>
           </div>
           <div className="prose">
