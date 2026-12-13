@@ -23,19 +23,19 @@ const inter = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "Archangel — Forward Deployed AI Engineering",
-  description: "Model-independent forward deployed AI engineering. We build, integrate and deploy production systems alongside your team, from Bangkok, Thailand.",
+  title: "Archangel — Forward Deployed Engineering",
+  description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.",
   applicationName: "Archangel",
   category: "technology",
   alternates: { canonical: "/", types: { "application/rss+xml": "/feed.xml" } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
-    title: "Archangel — Forward Deployed AI Engineering",
-    description: "Model-independent forward deployed AI engineering. We build, integrate and deploy production systems alongside your team, from Bangkok, Thailand.",
+    title: "Archangel — Forward Deployed Engineering",
+    description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.",
     type: "website", url: "/", locale: "en_TH", siteName: "Archangel",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Archangel — Forward Deployed AI Engineering" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Archangel — Forward Deployed Engineering" }],
   },
-  twitter: { card: "summary_large_image", title: "Archangel — Forward Deployed AI Engineering", description: "Model-independent forward deployed AI engineering. We build, integrate and deploy production systems alongside your team, from Bangkok, Thailand.", images: ["/opengraph-image"] },
+  twitter: { card: "summary_large_image", title: "Archangel — Forward Deployed Engineering", description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.", images: ["/opengraph-image"] },
 };
 
 const structuredData = {
@@ -45,7 +45,7 @@ const structuredData = {
       "@type": "Organization",
       "@id": `${site.url}/#organization`,
       name: site.legalName, alternateName: site.name, legalName: site.legalName, url: site.url,
-      logo: absoluteUrl("/favicon.ico"), email: site.email, slogan: "Forward deployed AI. Built for real work.",
+      logo: absoluteUrl("/favicon.ico"), email: site.email, slogan: "When the mission matters, Archangel deploys.",
       foundingDate: "2023-10-05",
       disambiguatingDescription: "Thailand-registered software and AI company based in Bangkok.",
       identifier: { "@type": "PropertyValue", propertyID: "Thailand DBD company registration", value: site.companyRegistrationNumber },
@@ -55,9 +55,9 @@ const structuredData = {
         { "@type": "WebPage", name: "ARCHANGEL CO., LTD. public company record", url: site.businessRegistryUrl },
         { "@type": "WebPage", name: "Archangel Company Limited Google Business Profile", url: site.googleBusinessProfileUrl },
       ],
-      description: "Archangel Company Limited is a Bangkok-based forward deployed AI engineering and software company helping teams design, integrate and operate production AI systems.",
+      description: "Archangel Company Limited helps organizations navigate complexity through embedded engineering and technical execution.",
       address: { "@type": "PostalAddress", streetAddress: site.streetAddress, addressLocality: "Bangkok", postalCode: site.postalCode, addressCountry: site.countryCode },
-      areaServed: { "@type": "Country", name: "Thailand" },
+      areaServed: [{ "@type": "Country", name: "Thailand" }, { "@type": "Place", name: "Southeast Asia" }],
       founder: { "@type": "Person", "@id": `${site.url}/#farhan-sabbir`, name: "Farhan Sabbir", jobTitle: "Founder & Executive Director", url: absoluteUrl("/farhan-sabbir"), sameAs: [site.linkedinUrl, site.githubUrl] },
       contactPoint: { "@type": "ContactPoint", contactType: "sales", email: site.email, telephone: site.phone, areaServed: "TH", availableLanguage: ["English"] },
       knowsAbout: ["Forward deployed engineering", "AI implementation", "Applied AI", "Model-agnostic AI deployment", "Enterprise AI agents", "AI evaluation", "Systems integration", "Healthcare AI", "Software product engineering"],

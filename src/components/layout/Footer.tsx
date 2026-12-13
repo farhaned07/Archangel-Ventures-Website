@@ -8,12 +8,12 @@ export function Footer() {
       <div className="footer-main">
         <div>
           <Link href="/" className="wordmark" aria-label="Archangel home">ΛRCHΛNGEL</Link>
-          <p>AI deployment.<br/>Built for the real world.</p>
+          <p>When the mission matters,<br/>Archangel deploys.</p>
           <span>Archangel Company Limited<br/>Bangkok, Thailand<br/>Thailand BOI promoted</span>
         </div>
         <nav aria-label="Footer navigation">
           <span>Explore</span>
-          <Link href="/services">Deployment services</Link>
+          <Link href="/services">Services</Link>
           <Link href="/implementation-partners">Implementation partnerships</Link>
           <Link href="/work">Selected work</Link>
           <Link href="/#approach">How we work</Link>
@@ -25,7 +25,7 @@ export function Footer() {
           <span>Connect</span>
           <a href={"mailto:"+site.email}>{site.email}<ArrowUpRight size={16} aria-hidden="true"/></a>
           <a href={site.companyLinkedinUrl} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={16} aria-hidden="true"/><span className="sr-only"> (opens in a new tab)</span></a>
-          <Link href="/book">Discuss a deployment <ArrowUpRight size={16} aria-hidden="true"/></Link>
+          <Link href="/book">Start a Mission <ArrowUpRight size={16} aria-hidden="true"/></Link>
         </div>
       </div>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} Archangel Company Limited · Thailand</span><Link href="/privacy">Privacy notice</Link></div>
