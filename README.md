@@ -1,10 +1,10 @@
-# Archangel Company Limited — AI Transformation Thailand
+# Archangel Company Limited — Forward Deployed Engineering
 
-Official website repository for **Archangel Company Limited**, a Bangkok-based, Thailand-registered and BOI-promoted software and AI company.
+Official website repository for **Archangel Company Limited**, a Bangkok-based, Thailand-registered and BOI-promoted engineering company.
 
 **Public website:** https://archangel-ventures-website.vercel.app  
 **Founder & Executive Director:** Farhan Sabbir  
-**Primary work:** AI transformation strategy and implementation, workflow redesign, applied AI systems and healthcare AI.
+**Primary work:** Forward deployed engineering, intelligent systems, systems integration, automation and technical advisory.
 
 ## Public identity
 
@@ -20,19 +20,16 @@ The repository name predates the current public company naming. The company repr
 
 ## What Archangel does
 
-Archangel works with management teams to:
+Engineering capability for critical missions. ARCHANGEL embeds engineering capability directly into organizations facing operational, technical and strategic complexity.
 
-1. identify expensive or repetitive work,
-2. redesign the underlying workflow,
-3. build and deploy the right AI system,
-4. measure the operating result.
-
-The current commercial focus is AI transformation in Thailand, supported by applied AI product and engineering work.
-
-International technology companies can also engage Archangel through recurring embedded, dedicated or managed implementation partnerships, with monthly and annual options.
+When the mission matters, Archangel deploys.
 
 ## Key public pages
 
+- [Home](https://archangel-ventures-website.vercel.app/)
+- [Capabilities](https://archangel-ventures-website.vercel.app/capabilities)
+- [Missions](https://archangel-ventures-website.vercel.app/missions)
+- [Start a Mission](https://archangel-ventures-website.vercel.app/book)
 - [Implementation partnerships](https://archangel-ventures-website.vercel.app/implementation-partners)
 
 - [Archangel Company Limited](https://archangel-ventures-website.vercel.app/company)
@@ -56,7 +53,7 @@ Next.js 16
 React 19
 TypeScript
 Tailwind CSS 4
-Framer Motion
+CSS and SVG motion
 Lucide React
 ESLint
 ```
@@ -64,7 +61,7 @@ ESLint
 ## Running locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -74,3 +71,5 @@ npm run dev
 npm run build
 npm run start
 ```
+
+Validate a running deployment with `npm run verify:site -- https://archangel-ventures-website.vercel.app`.

@@ -7,3 +7,7 @@ The booking URL, calendar target, mailto target, tracking data attributes, envir
 Mission records are deliberately labeled as original product development, synthetic studies or live public web engineering; no invented client outcomes.
 
 Motion is lightweight CSS and SVG, with reduced-motion support. Primary UI uses local Inter fonts and no stock photography.
+
+## Editorial release cleanup
+
+Removed unreferenced starter SVGs, the unused class utility and its direct dependencies, unused Framer Motion dependencies, and selectors belonging to retired card/manifesto layouts. The retained public demonstrations, historical branded assets, legacy URLs, calendar integration, SEO metadata, environment configuration and analytics remain intact. The revised hero, company identity and selected mission ledger share the same core system.
