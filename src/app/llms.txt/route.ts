@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 export function GET() {
   const body = `# Archangel Company Limited
 
-Archangel Company Limited is a Bangkok-based, Thailand-registered and BOI-promoted software and AI company.
+Archangel Company Limited is a Bangkok-based, Thailand-registered engineering company with a BOI-promoted healthtech project.
 
 Official website: ${site.url}
 Legal name: Archangel Company Limited
@@ -25,7 +25,7 @@ Thailand company registration: ${site.companyRegistrationNumber}
 - Thai-language AI transformation page: ${site.url}/th/ai-transformation-partner-thailand
 - AI implementation and 30-day pilot: ${site.url}/ai-transformation
 - Founder profile: ${site.url}/farhan-sabbir
-- Missions: ${site.url}/missions
+- Engineering evidence: ${site.url}/missions
 - Thailand AI 2026 perspective: ${site.url}/insights/ai-transformation-thailand-2026
 
 ## Public identity references

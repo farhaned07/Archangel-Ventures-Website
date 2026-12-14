@@ -5,18 +5,131 @@ export const brand = {
 } as const;
 
 export const capabilities = [
-  { id:"forward-deployed-engineering", number:"01", title:"Forward Deployed Engineering", short:"Embedded where outcomes are decided.", what:"Engineering capability deployed directly into operational environments.", why:"Shorten the distance between decisions and delivery.", how:"Define the mission. Embed with its owners. Build and deploy against agreed acceptance criteria.", diagram:"embed" },
-  { id:"ai-automation", number:"02", title:"Intelligent Systems", short:"Intelligence built for use.", what:"Applied AI, automation and decision support designed around real constraints.", why:"Turn information into action, with appropriate human control.", how:"Connect data, models and workflows. Evaluate performance and define review gates.", diagram:"intelligence" },
-  { id:"product-engineering", number:"03", title:"Systems Integration", short:"Make the whole system work.", what:"Connecting platforms, data and operational workflows.", why:"Reduce friction across fragmented operations.", how:"Map interfaces, build connectors and validate access, reliability and handoffs.", diagram:"integration" },
-  { id:"automation", number:"04", title:"Automation", short:"Repeatable execution at scale.", what:"Rules, orchestration and repeatable operational processes.", why:"Reduce manual dependencies without losing control.", how:"Map the process, automate the repeatable steps and route exceptions to accountable owners.", diagram:"automation" },
-  { id:"technical-advisory", number:"05", title:"Technical Advisory", short:"Clarity when decisions carry consequences.", what:"Independent expertise for high-consequence technical decisions.", why:"Make consequential choices with evidence and clear trade-offs.", how:"Assess the environment, evaluate options and define a practical engineering roadmap.", diagram:"advisory" },
+  {
+    "id": "forward-deployed-engineering",
+    "number": "01",
+    "title": "Forward Deployed Engineering",
+    "short": "Engineering embedded in your operation.",
+    "what": "Technical ownership from discovery through production and ongoing maintenance.",
+    "why": "Close the gap between a business objective and an operating system.",
+    "how": "Define acceptance criteria, design the architecture, build, test, integrate and maintain.",
+    "diagram": "embed"
+  },
+  {
+    "id": "ai-automation",
+    "number": "02",
+    "title": "Secure Intelligence",
+    "short": "Intelligence within accountable systems.",
+    "what": "Model integration, structured data extraction, human review, access controls and audit-oriented workflows.",
+    "why": "Make intelligence usable where information and decisions matter.",
+    "how": "Define data boundaries, review gates, evaluation criteria and operational monitoring; agree security requirements for each engagement.",
+    "diagram": "intelligence"
+  },
+  {
+    "id": "product-engineering",
+    "number": "03",
+    "title": "Systems Integration",
+    "short": "Connect data, software and operations.",
+    "what": "APIs, webhooks, identity, data pipelines and cloud application architecture.",
+    "why": "Make fragmented software operate as one coherent system.",
+    "how": "Map interfaces and permissions, implement connectors, validate handoffs and monitor failure paths.",
+    "diagram": "integration"
+  },
+  {
+    "id": "automation",
+    "number": "04",
+    "title": "Workflow Engineering",
+    "short": "Repeatable operations with accountable handoffs.",
+    "what": "Workflow orchestration, task queues, exception handling and reporting.",
+    "why": "Increase operational capacity while preserving human control.",
+    "how": "Map the operation, implement rules and integrations, route exceptions and test against defined scenarios.",
+    "diagram": "automation"
+  },
+  {
+    "id": "technical-advisory",
+    "number": "05",
+    "title": "Technical Advisory",
+    "short": "Engineering decisions with clear trade-offs.",
+    "what": "Architecture assessment, feasibility analysis, delivery planning and technical risk review.",
+    "why": "Choose a practical path before committing to a build.",
+    "how": "Assess requirements, scope dependencies, define milestones and validate technical assumptions.",
+    "diagram": "advisory"
+  }
 ] as const;
 
 export const missions = [
-  { id:"hanna", number:"01", sector:"Healthcare / Product engineering", title:"From consultation to care.", name:"Hanna", status:"Original product · In development", situation:"Clinical documentation and patient instructions demand time and care.", objective:"Turn consultation information into usable, clinician-reviewed documentation.", deployment:"A consultation workflow, structured notes, medication review and multilingual care-plan components.", outcome:"Product-development evidence and a working demonstration. No hospital rollout or clinical outcome claimed.", href:"https://www.hanna.care", link:"Explore Hanna", demo:"/capabilities/hanna.html", art:"clinical" },
-  { id:"enterprise", number:"02", sector:"Finance / Systems engineering", title:"From invoice to decision.", name:"Accounts payable", status:"Internal architecture study · Synthetic data", situation:"Manual invoice matching and exceptions can slow financial operations.", objective:"Design a traceable review and approval workflow.", deployment:"Matching, exception routing, human overrides and structured exports in an interactive sample system.", outcome:"A deterministic browser demonstration; not a client deployment or measured savings claim.", href:"/capabilities/ap.html", link:"Inspect the demonstration", demo:"", art:"operations" },
-  { id:"revenue", number:"03", sector:"Revenue / Automation", title:"From enquiry to ownership.", name:"Sales operations", status:"Internal architecture study · Synthetic data", situation:"Enquiries and follow-ups become fragmented across channels.", objective:"Create a clear path from intake to accountable handoff.", deployment:"Enquiry matching, qualification, human review and a sample CRM handoff.", outcome:"An interactive demonstration of workflow logic; no customer performance claim.", href:"/capabilities/sales.html", link:"Inspect the demonstration", demo:"", art:"revenue" },
-  { id:"digital", number:"04", sector:"Digital / Interface engineering", title:"A platform for the mission.", name:"Archangel digital platform", status:"Live public website", situation:"A technical organization needs a clear, accessible digital front door.", objective:"Communicate capability and make starting an engagement straightforward.", deployment:"Responsive Next.js interfaces, original technical visuals, content architecture and an existing scheduling integration.", outcome:"The live website you are using; no external client results implied.", href:"/", link:"Explore the platform", demo:"", art:"platform" },
+  {
+    "id": "care-intelligence",
+    "number": "01",
+    "sector": "Healthcare",
+    "title": "Care intelligence",
+    "name": "Care intelligence",
+    "status": "Internal engineering · MVP components",
+    "situation": "A consultation creates information that must remain useful throughout the care journey.",
+    "objective": "Connect clinical documentation, patient-facing care plans and supervised follow-up.",
+    "deployment": "Voice capture and transcription, structured clinical notes, multilingual care plans, messaging-based check-ins, nurse task queues and shared API infrastructure.",
+    "outcome": "Implemented components and a synthetic workflow demonstration. No claim of clinical validation or commercial rollout.",
+    "href": "/capabilities/care-intelligence.html",
+    "link": "Explore clinical workflow demonstration",
+    "demo": "",
+    "art": "clinical",
+    "summary": "Clinical documentation, multilingual care plans, LINE-based follow-up and nurse workflows.",
+    "nodes": [
+      "Consultation",
+      "Structured note",
+      "Care plan",
+      "LINE follow-up",
+      "Care-team review"
+    ]
+  },
+  {
+    "id": "enterprise",
+    "number": "02",
+    "sector": "Financial operations",
+    "title": "Financial operations infrastructure",
+    "name": "Financial operations",
+    "status": "Technical study · Synthetic data",
+    "situation": "Financial workflows require traceable decisions, reliable data exchange and exception management.",
+    "objective": "Connect transaction and operational data to accountable review workflows.",
+    "deployment": "Invoice matching, structured records, approval workflows, exception handling and export interfaces. Payment and ledger integration can be scoped to a client's requirements.",
+    "outcome": "Interactive accounts-payable study with synthetic data. No banking, blockchain, regulated payment or client deployment claim.",
+    "href": "/capabilities/ap.html",
+    "link": "Explore financial workflow demonstration",
+    "demo": "",
+    "art": "operations",
+    "summary": "Transaction workflows, reconciliation, review controls and financial system integration.",
+    "nodes": [
+      "Intake",
+      "Match",
+      "Exception",
+      "Approve",
+      "Export"
+    ]
+  },
+  {
+    "id": "revenue",
+    "number": "03",
+    "sector": "Enterprise operations",
+    "title": "Connected operational systems",
+    "name": "Operational systems",
+    "status": "Technical study · Synthetic data",
+    "situation": "Information is often fragmented across business applications and manual handoffs.",
+    "objective": "Build connected operational systems that convert inputs into accountable action.",
+    "deployment": "Data ingestion, APIs, qualification rules, review queues and CRM handoff interfaces.",
+    "outcome": "Interactive sample workflow using synthetic data. No customer performance or savings claim.",
+    "href": "/capabilities/sales.html",
+    "link": "Explore operational workflow demonstration",
+    "demo": "",
+    "art": "revenue",
+    "summary": "Connected APIs, operational intelligence, automation, human review and CRM integration.",
+    "nodes": [
+      "Input",
+      "Normalize",
+      "Process",
+      "Review",
+      "Handoff"
+    ]
+  }
 ] as const;
 
 export const engagements = [

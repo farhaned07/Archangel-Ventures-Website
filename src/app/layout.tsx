@@ -21,18 +21,18 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: "Archangel — Forward Deployed Engineering",
-  description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.",
+  description: "Forward deployed engineering and Secure Intelligence. Design, build, integration and maintenance from Bangkok, Thailand.",
   applicationName: "Archangel",
   category: "technology",
   alternates: { canonical: "/", types: { "application/rss+xml": "/feed.xml" } },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
     title: "Archangel — Forward Deployed Engineering",
-    description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.",
+    description: "Forward deployed engineering and Secure Intelligence. Design, build, integration and maintenance from Bangkok, Thailand.",
     type: "website", url: "/", locale: "en_TH", siteName: "Archangel",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Archangel — Forward Deployed Engineering" }],
   },
-  twitter: { card: "summary_large_image", title: "Archangel — Forward Deployed Engineering", description: "Engineering capability for critical missions. Embedded engineering and technical execution from Bangkok, Southeast Asia.", images: ["/opengraph-image"] },
+  twitter: { card: "summary_large_image", title: "Archangel — Forward Deployed Engineering", description: "Forward deployed engineering and Secure Intelligence. Design, build, integration and maintenance from Bangkok, Thailand.", images: ["/opengraph-image"] },
 };
 
 const structuredData = {
@@ -44,7 +44,7 @@ const structuredData = {
       name: site.legalName, alternateName: site.name, legalName: site.legalName, url: site.url,
       logo: absoluteUrl("/favicon.ico"), email: site.email, slogan: "When the mission matters, Archangel deploys.",
       foundingDate: "2023-10-05",
-      disambiguatingDescription: "Thailand-registered software and AI company based in Bangkok.",
+      disambiguatingDescription: "Thailand-registered engineering company based in Bangkok with a BOI-promoted healthtech project.",
       identifier: { "@type": "PropertyValue", propertyID: "Thailand DBD company registration", value: site.companyRegistrationNumber },
       sameAs: [site.companyLinkedinUrl, site.businessRegistryUrl, site.googleBusinessProfileUrl],
       hasMap: site.googleBusinessProfileUrl,
@@ -57,7 +57,7 @@ const structuredData = {
       areaServed: [{ "@type": "Country", name: "Thailand" }, { "@type": "Place", name: "Southeast Asia" }],
       founder: { "@type": "Person", "@id": `${site.url}/#farhan-sabbir`, name: "Farhan Sabbir", jobTitle: "Founder & Executive Director", url: absoluteUrl("/farhan-sabbir"), sameAs: [site.linkedinUrl, site.githubUrl] },
       contactPoint: { "@type": "ContactPoint", contactType: "sales", email: site.email, telephone: site.phone, areaServed: "TH", availableLanguage: ["English"] },
-      knowsAbout: ["Forward deployed engineering", "AI implementation", "Applied AI", "Model-agnostic AI deployment", "Enterprise AI agents", "AI evaluation", "Systems integration", "Healthcare AI", "Software product engineering"],
+      knowsAbout: ["Forward deployed engineering", "AI implementation", "Applied AI", "Model-agnostic AI deployment", "Enterprise AI agents", "AI evaluation", "Systems integration", "Care intelligence", "Secure Intelligence", "Software product engineering"],
     },
     {
       "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, alternateName: site.legalName,

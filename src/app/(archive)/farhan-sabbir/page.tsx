@@ -131,12 +131,12 @@ export default function FarhanSabbirPage() {
           </p>
           <p>
             That work includes software product development, intelligent workflows,
-            healthcare documentation and multilingual care planning through Hanna,
+            healthcare documentation, multilingual care planning and messaging-based follow-up,
             and digital platform engineering.
           </p>
           <p>
             Based in Bangkok, he works through Archangel Company Limited, a
-            Thailand BOI promoted software and AI company.
+            Thailand-registered engineering company with a BOI-promoted healthtech project.
           </p>
           <TextLink href="/work">Explore Archangel’s work</TextLink>
         </div>

@@ -1,0 +1,3 @@
+# Evidence-first positioning
+
+Archangel is a forward-deployed engineering company, not a multi-product healthtech vendor. Secure Intelligence is an engineering discipline; care intelligence, financial operations and connected operational systems are fields of application. Present implemented internal components and synthetic studies with explicit maturity. Do not claim client deployments, clinical validation, security certification, blockchain finance or defence track record without verified evidence. Preserve legacy URLs, booking, fees and existing SEO routes. The new public care workflow demonstration is unbranded; legacy URL is retained for compatibility.
